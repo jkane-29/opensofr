@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-02",
- "generated_at": "2026-12-03T15:53:19Z",
+ "as_of": "2026-12-03",
+ "generated_at": "2026-12-04T21:29:29Z",
  "description": "Monthly SOFR forward curve fitted to CME SOFR futures, 10 years.",
  "units": "percent per annum, ACT/360",
  "fields": {
@@ -11,8 +11,8 @@
   "status": "fixed | partially_fixed | market | extrapolated"
  },
  "last_sofr_fixing": {
-  "date": "2026-12-02",
-  "rate": 3.99
+  "date": "2026-12-03",
+  "rate": 3.93
  },
  "model": {
   "hw_sigma": 0.009,
@@ -22,9 +22,9 @@
   "smooth_back": 0.2,
   "min_oi_serial": 1,
   "instruments": 60,
-  "max_abs_residual_bp": 0.656,
-  "rms_residual_bp": 0.213,
-  "max_abs_residual_liquid_bp": 0.618,
+  "max_abs_residual_bp": 0.67,
+  "rms_residual_bp": 0.195,
+  "max_abs_residual_liquid_bp": 0.339,
   "last_contract_end": "2036-06-18"
  },
  "source": {
@@ -42,57 +42,57 @@
   {
    "year": 2026,
    "months": 1,
-   "avg_forward_1m": 4.12143
+   "avg_forward_1m": 4.11682
   },
   {
    "year": 2027,
    "months": 12,
-   "avg_forward_1m": 4.63976
+   "avg_forward_1m": 4.62593
   },
   {
    "year": 2028,
    "months": 12,
-   "avg_forward_1m": 4.64629
+   "avg_forward_1m": 4.647
   },
   {
    "year": 2029,
    "months": 12,
-   "avg_forward_1m": 4.4997
+   "avg_forward_1m": 4.50867
   },
   {
    "year": 2030,
    "months": 12,
-   "avg_forward_1m": 4.47892
+   "avg_forward_1m": 4.48734
   },
   {
    "year": 2031,
    "months": 12,
-   "avg_forward_1m": 4.52881
+   "avg_forward_1m": 4.53121
   },
   {
    "year": 2032,
    "months": 12,
-   "avg_forward_1m": 4.62542
+   "avg_forward_1m": 4.62552
   },
   {
    "year": 2033,
    "months": 12,
-   "avg_forward_1m": 4.71742
+   "avg_forward_1m": 4.71753
   },
   {
    "year": 2034,
    "months": 12,
-   "avg_forward_1m": 4.78013
+   "avg_forward_1m": 4.78025
   },
   {
    "year": 2035,
    "months": 12,
-   "avg_forward_1m": 4.83288
+   "avg_forward_1m": 4.83301
   },
   {
    "year": 2036,
    "months": 12,
-   "avg_forward_1m": 4.874
+   "avg_forward_1m": 4.87413
   }
  ],
  "curve": [
@@ -101,9 +101,9 @@
    "reset_date": "2026-12-01",
    "end_date": "2027-01-01",
    "days": 31,
-   "forward_1m": 4.12143,
-   "avg_overnight": 4.1146,
-   "futures_implied": 4.12142,
+   "forward_1m": 4.11682,
+   "avg_overnight": 4.11,
+   "futures_implied": 4.11681,
    "convexity_bp": 0.0,
    "status": "partially_fixed"
   },
@@ -112,9 +112,9 @@
    "reset_date": "2027-01-01",
    "end_date": "2027-02-01",
    "days": 31,
-   "forward_1m": 4.2202,
-   "avg_overnight": 4.21308,
-   "futures_implied": 4.22022,
+   "forward_1m": 4.21396,
+   "avg_overnight": 4.20687,
+   "futures_implied": 4.21398,
    "convexity_bp": 0.0,
    "status": "market"
   },
@@ -123,9 +123,9 @@
    "reset_date": "2027-02-01",
    "end_date": "2027-03-01",
    "days": 28,
-   "forward_1m": 4.37285,
-   "avg_overnight": 4.36598,
-   "futures_implied": 4.37298,
+   "forward_1m": 4.36725,
+   "avg_overnight": 4.3604,
+   "futures_implied": 4.36738,
    "convexity_bp": 0.01,
    "status": "market"
   },
@@ -134,9 +134,9 @@
    "reset_date": "2027-03-01",
    "end_date": "2027-04-01",
    "days": 31,
-   "forward_1m": 4.45452,
-   "avg_overnight": 4.44654,
-   "futures_implied": 4.45481,
+   "forward_1m": 4.44593,
+   "avg_overnight": 4.43798,
+   "futures_implied": 4.44621,
    "convexity_bp": 0.03,
    "status": "market"
   },
@@ -145,9 +145,9 @@
    "reset_date": "2027-04-01",
    "end_date": "2027-05-01",
    "days": 30,
-   "forward_1m": 4.55781,
-   "avg_overnight": 4.54969,
-   "futures_implied": 4.5583,
+   "forward_1m": 4.54558,
+   "avg_overnight": 4.5375,
+   "futures_implied": 4.54606,
    "convexity_bp": 0.05,
    "status": "market"
   },
@@ -156,9 +156,9 @@
    "reset_date": "2027-05-01",
    "end_date": "2027-06-01",
    "days": 31,
-   "forward_1m": 4.63283,
-   "avg_overnight": 4.62421,
-   "futures_implied": 4.63358,
+   "forward_1m": 4.62038,
+   "avg_overnight": 4.61182,
+   "futures_implied": 4.62112,
    "convexity_bp": 0.07,
    "status": "market"
   },
@@ -167,9 +167,9 @@
    "reset_date": "2027-06-01",
    "end_date": "2027-07-01",
    "days": 30,
-   "forward_1m": 4.71255,
-   "avg_overnight": 4.70394,
-   "futures_implied": 4.71373,
+   "forward_1m": 4.69422,
+   "avg_overnight": 4.68567,
+   "futures_implied": 4.69539,
    "convexity_bp": 0.12,
    "status": "market"
   },
@@ -178,9 +178,9 @@
    "reset_date": "2027-07-01",
    "end_date": "2027-08-01",
    "days": 31,
-   "forward_1m": 4.75028,
-   "avg_overnight": 4.74123,
-   "futures_implied": 4.75171,
+   "forward_1m": 4.72994,
+   "avg_overnight": 4.72096,
+   "futures_implied": 4.73135,
    "convexity_bp": 0.14,
    "status": "market"
   },
@@ -189,9 +189,9 @@
    "reset_date": "2027-08-01",
    "end_date": "2027-09-01",
    "days": 31,
-   "forward_1m": 4.77963,
-   "avg_overnight": 4.77038,
-   "futures_implied": 4.78161,
+   "forward_1m": 4.76405,
+   "avg_overnight": 4.75486,
+   "futures_implied": 4.76601,
    "convexity_bp": 0.2,
    "status": "market"
   },
@@ -200,9 +200,9 @@
    "reset_date": "2027-09-01",
    "end_date": "2027-10-01",
    "days": 30,
-   "forward_1m": 4.7955,
-   "avg_overnight": 4.78657,
-   "futures_implied": 4.79792,
+   "forward_1m": 4.78092,
+   "avg_overnight": 4.77205,
+   "futures_implied": 4.78333,
    "convexity_bp": 0.24,
    "status": "market"
   },
@@ -211,10 +211,10 @@
    "reset_date": "2027-10-01",
    "end_date": "2027-11-01",
    "days": 31,
-   "forward_1m": 4.81044,
-   "avg_overnight": 4.8012,
-   "futures_implied": 4.81341,
-   "convexity_bp": 0.3,
+   "forward_1m": 4.79606,
+   "avg_overnight": 4.78687,
+   "futures_implied": 4.79901,
+   "convexity_bp": 0.29,
    "status": "market"
   },
   {
@@ -222,9 +222,9 @@
    "reset_date": "2027-11-01",
    "end_date": "2027-12-01",
    "days": 30,
-   "forward_1m": 4.79959,
-   "avg_overnight": 4.79063,
-   "futures_implied": 4.80312,
+   "forward_1m": 4.7798,
+   "avg_overnight": 4.77092,
+   "futures_implied": 4.78332,
    "convexity_bp": 0.35,
    "status": "market"
   },
@@ -233,10 +233,10 @@
    "reset_date": "2027-12-01",
    "end_date": "2028-01-01",
    "days": 31,
-   "forward_1m": 4.79092,
-   "avg_overnight": 4.78169,
-   "futures_implied": 4.79528,
-   "convexity_bp": 0.44,
+   "forward_1m": 4.7731,
+   "avg_overnight": 4.76394,
+   "futures_implied": 4.77744,
+   "convexity_bp": 0.43,
    "status": "market"
   },
   {
@@ -244,9 +244,9 @@
    "reset_date": "2028-01-01",
    "end_date": "2028-02-01",
    "days": 31,
-   "forward_1m": 4.77834,
-   "avg_overnight": 4.76918,
-   "futures_implied": 4.78315,
+   "forward_1m": 4.76249,
+   "avg_overnight": 4.75339,
+   "futures_implied": 4.76728,
    "convexity_bp": 0.48,
    "status": "market"
   },
@@ -255,9 +255,9 @@
    "reset_date": "2028-02-01",
    "end_date": "2028-03-01",
    "days": 29,
-   "forward_1m": 4.72865,
-   "avg_overnight": 4.72029,
-   "futures_implied": 4.73433,
+   "forward_1m": 4.71945,
+   "avg_overnight": 4.71113,
+   "futures_implied": 4.72511,
    "convexity_bp": 0.57,
    "status": "market"
   },
@@ -266,9 +266,9 @@
    "reset_date": "2028-03-01",
    "end_date": "2028-04-01",
    "days": 31,
-   "forward_1m": 4.71622,
-   "avg_overnight": 4.70722,
-   "futures_implied": 4.72233,
+   "forward_1m": 4.7155,
+   "avg_overnight": 4.70649,
+   "futures_implied": 4.72158,
    "convexity_bp": 0.61,
    "status": "market"
   },
@@ -277,10 +277,10 @@
    "reset_date": "2028-04-01",
    "end_date": "2028-05-01",
    "days": 30,
-   "forward_1m": 4.69472,
-   "avg_overnight": 4.68619,
-   "futures_implied": 4.70178,
-   "convexity_bp": 0.71,
+   "forward_1m": 4.69437,
+   "avg_overnight": 4.68584,
+   "futures_implied": 4.70141,
+   "convexity_bp": 0.7,
    "status": "market"
   },
   {
@@ -288,9 +288,9 @@
    "reset_date": "2028-05-01",
    "end_date": "2028-06-01",
    "days": 31,
-   "forward_1m": 4.67096,
-   "avg_overnight": 4.66219,
-   "futures_implied": 4.67909,
+   "forward_1m": 4.67169,
+   "avg_overnight": 4.66292,
+   "futures_implied": 4.6798,
    "convexity_bp": 0.81,
    "status": "market"
   },
@@ -299,9 +299,9 @@
    "reset_date": "2028-06-01",
    "end_date": "2028-07-01",
    "days": 30,
-   "forward_1m": 4.64855,
-   "avg_overnight": 4.64016,
-   "futures_implied": 4.65764,
+   "forward_1m": 4.65105,
+   "avg_overnight": 4.64266,
+   "futures_implied": 4.66011,
    "convexity_bp": 0.91,
    "status": "market"
   },
@@ -310,9 +310,9 @@
    "reset_date": "2028-07-01",
    "end_date": "2028-08-01",
    "days": 31,
-   "forward_1m": 4.62934,
-   "avg_overnight": 4.62071,
-   "futures_implied": 4.63934,
+   "forward_1m": 4.6335,
+   "avg_overnight": 4.62484,
+   "futures_implied": 4.64346,
    "convexity_bp": 1.0,
    "status": "market"
   },
@@ -321,10 +321,10 @@
    "reset_date": "2028-08-01",
    "end_date": "2028-09-01",
    "days": 31,
-   "forward_1m": 4.60908,
-   "avg_overnight": 4.60048,
-   "futures_implied": 4.62015,
-   "convexity_bp": 1.11,
+   "forward_1m": 4.61423,
+   "avg_overnight": 4.60561,
+   "futures_implied": 4.62526,
+   "convexity_bp": 1.1,
    "status": "market"
   },
   {
@@ -332,9 +332,9 @@
    "reset_date": "2028-09-01",
    "end_date": "2028-10-01",
    "days": 30,
-   "forward_1m": 4.59179,
-   "avg_overnight": 4.58363,
-   "futures_implied": 4.60393,
+   "forward_1m": 4.59686,
+   "avg_overnight": 4.58868,
+   "futures_implied": 4.60896,
    "convexity_bp": 1.21,
    "status": "market"
   },
@@ -343,9 +343,9 @@
    "reset_date": "2028-10-01",
    "end_date": "2028-11-01",
    "days": 31,
-   "forward_1m": 4.57724,
-   "avg_overnight": 4.56882,
-   "futures_implied": 4.59049,
+   "forward_1m": 4.58205,
+   "avg_overnight": 4.57361,
+   "futures_implied": 4.59525,
    "convexity_bp": 1.32,
    "status": "market"
   },
@@ -354,10 +354,10 @@
    "reset_date": "2028-11-01",
    "end_date": "2028-12-01",
    "days": 30,
-   "forward_1m": 4.56202,
-   "avg_overnight": 4.5539,
-   "futures_implied": 4.57649,
-   "convexity_bp": 1.45,
+   "forward_1m": 4.56735,
+   "avg_overnight": 4.55922,
+   "futures_implied": 4.58178,
+   "convexity_bp": 1.44,
    "status": "market"
   },
   {
@@ -365,9 +365,9 @@
    "reset_date": "2028-12-01",
    "end_date": "2029-01-01",
    "days": 31,
-   "forward_1m": 4.54852,
-   "avg_overnight": 4.54026,
-   "futures_implied": 4.56423,
+   "forward_1m": 4.55544,
+   "avg_overnight": 4.54715,
+   "futures_implied": 4.57111,
    "convexity_bp": 1.57,
    "status": "market"
   },
@@ -376,9 +376,9 @@
    "reset_date": "2029-01-01",
    "end_date": "2029-02-01",
    "days": 31,
-   "forward_1m": 4.53648,
-   "avg_overnight": 4.52821,
-   "futures_implied": 4.55342,
+   "forward_1m": 4.54543,
+   "avg_overnight": 4.53712,
+   "futures_implied": 4.56232,
    "convexity_bp": 1.69,
    "status": "market"
   },
@@ -387,10 +387,10 @@
    "reset_date": "2029-02-01",
    "end_date": "2029-03-01",
    "days": 28,
-   "forward_1m": 4.52448,
-   "avg_overnight": 4.51712,
-   "futures_implied": 4.54275,
-   "convexity_bp": 1.83,
+   "forward_1m": 4.5352,
+   "avg_overnight": 4.52781,
+   "futures_implied": 4.55343,
+   "convexity_bp": 1.82,
    "status": "market"
   },
   {
@@ -398,9 +398,9 @@
    "reset_date": "2029-03-01",
    "end_date": "2029-04-01",
    "days": 31,
-   "forward_1m": 4.51654,
-   "avg_overnight": 4.50833,
-   "futures_implied": 4.53616,
+   "forward_1m": 4.52803,
+   "avg_overnight": 4.51978,
+   "futures_implied": 4.5476,
    "convexity_bp": 1.96,
    "status": "market"
   },
@@ -409,10 +409,10 @@
    "reset_date": "2029-04-01",
    "end_date": "2029-05-01",
    "days": 30,
-   "forward_1m": 4.50933,
-   "avg_overnight": 4.50138,
-   "futures_implied": 4.5303,
-   "convexity_bp": 2.1,
+   "forward_1m": 4.52035,
+   "avg_overnight": 4.51237,
+   "futures_implied": 4.54127,
+   "convexity_bp": 2.09,
    "status": "market"
   },
   {
@@ -420,10 +420,10 @@
    "reset_date": "2029-05-01",
    "end_date": "2029-06-01",
    "days": 31,
-   "forward_1m": 4.50322,
-   "avg_overnight": 4.49507,
-   "futures_implied": 4.52569,
-   "convexity_bp": 2.25,
+   "forward_1m": 4.5126,
+   "avg_overnight": 4.50441,
+   "futures_implied": 4.53502,
+   "convexity_bp": 2.24,
    "status": "market"
   },
   {
@@ -431,10 +431,10 @@
    "reset_date": "2029-06-01",
    "end_date": "2029-07-01",
    "days": 30,
-   "forward_1m": 4.49769,
-   "avg_overnight": 4.48983,
-   "futures_implied": 4.52169,
-   "convexity_bp": 2.4,
+   "forward_1m": 4.50482,
+   "avg_overnight": 4.49693,
+   "futures_implied": 4.52876,
+   "convexity_bp": 2.39,
    "status": "market"
   },
   {
@@ -442,9 +442,9 @@
    "reset_date": "2029-07-01",
    "end_date": "2029-08-01",
    "days": 31,
-   "forward_1m": 4.49371,
-   "avg_overnight": 4.48555,
-   "futures_implied": 4.51923,
+   "forward_1m": 4.49902,
+   "avg_overnight": 4.49084,
+   "futures_implied": 4.52449,
    "convexity_bp": 2.55,
    "status": "market"
   },
@@ -453,10 +453,10 @@
    "reset_date": "2029-08-01",
    "end_date": "2029-09-01",
    "days": 31,
-   "forward_1m": 4.48997,
-   "avg_overnight": 4.48181,
-   "futures_implied": 4.51714,
-   "convexity_bp": 2.72,
+   "forward_1m": 4.49472,
+   "avg_overnight": 4.48654,
+   "futures_implied": 4.52184,
+   "convexity_bp": 2.71,
    "status": "market"
   },
   {
@@ -464,9 +464,9 @@
    "reset_date": "2029-09-01",
    "end_date": "2029-10-01",
    "days": 30,
-   "forward_1m": 4.48682,
-   "avg_overnight": 4.47901,
-   "futures_implied": 4.51546,
+   "forward_1m": 4.49264,
+   "avg_overnight": 4.48481,
+   "futures_implied": 4.52122,
    "convexity_bp": 2.86,
    "status": "market"
   },
@@ -475,10 +475,10 @@
    "reset_date": "2029-10-01",
    "end_date": "2029-11-01",
    "days": 31,
-   "forward_1m": 4.48349,
-   "avg_overnight": 4.47541,
-   "futures_implied": 4.51396,
-   "convexity_bp": 3.05,
+   "forward_1m": 4.49183,
+   "avg_overnight": 4.48372,
+   "futures_implied": 4.52224,
+   "convexity_bp": 3.04,
    "status": "market"
   },
   {
@@ -486,10 +486,10 @@
    "reset_date": "2029-11-01",
    "end_date": "2029-12-01",
    "days": 30,
-   "forward_1m": 4.47919,
-   "avg_overnight": 4.47143,
-   "futures_implied": 4.51136,
-   "convexity_bp": 3.22,
+   "forward_1m": 4.49036,
+   "avg_overnight": 4.48255,
+   "futures_implied": 4.52246,
+   "convexity_bp": 3.21,
    "status": "market"
   },
   {
@@ -497,9 +497,9 @@
    "reset_date": "2029-12-01",
    "end_date": "2030-01-01",
    "days": 31,
-   "forward_1m": 4.47548,
-   "avg_overnight": 4.46741,
-   "futures_implied": 4.50929,
+   "forward_1m": 4.48899,
+   "avg_overnight": 4.48087,
+   "futures_implied": 4.52274,
    "convexity_bp": 3.38,
    "status": "market"
   },
@@ -508,10 +508,10 @@
    "reset_date": "2030-01-01",
    "end_date": "2030-02-01",
    "days": 31,
-   "forward_1m": 4.47195,
-   "avg_overnight": 4.46391,
-   "futures_implied": 4.50761,
-   "convexity_bp": 3.57,
+   "forward_1m": 4.48706,
+   "avg_overnight": 4.47897,
+   "futures_implied": 4.52266,
+   "convexity_bp": 3.56,
    "status": "market"
   },
   {
@@ -519,9 +519,9 @@
    "reset_date": "2030-02-01",
    "end_date": "2030-03-01",
    "days": 28,
-   "forward_1m": 4.46981,
-   "avg_overnight": 4.46263,
-   "futures_implied": 4.50734,
+   "forward_1m": 4.485,
+   "avg_overnight": 4.47778,
+   "futures_implied": 4.52247,
    "convexity_bp": 3.75,
    "status": "market"
   },
@@ -530,9 +530,9 @@
    "reset_date": "2030-03-01",
    "end_date": "2030-04-01",
    "days": 31,
-   "forward_1m": 4.47171,
-   "avg_overnight": 4.46367,
-   "futures_implied": 4.51113,
+   "forward_1m": 4.48553,
+   "avg_overnight": 4.47744,
+   "futures_implied": 4.52488,
    "convexity_bp": 3.94,
    "status": "market"
   },
@@ -541,9 +541,9 @@
    "reset_date": "2030-04-01",
    "end_date": "2030-05-01",
    "days": 30,
-   "forward_1m": 4.47364,
-   "avg_overnight": 4.46588,
-   "futures_implied": 4.51496,
+   "forward_1m": 4.48516,
+   "avg_overnight": 4.47736,
+   "futures_implied": 4.52642,
    "convexity_bp": 4.13,
    "status": "market"
   },
@@ -552,10 +552,10 @@
    "reset_date": "2030-05-01",
    "end_date": "2030-06-01",
    "days": 31,
-   "forward_1m": 4.47592,
-   "avg_overnight": 4.46786,
-   "futures_implied": 4.51921,
-   "convexity_bp": 4.33,
+   "forward_1m": 4.48495,
+   "avg_overnight": 4.47686,
+   "futures_implied": 4.52818,
+   "convexity_bp": 4.32,
    "status": "market"
   },
   {
@@ -563,10 +563,10 @@
    "reset_date": "2030-06-01",
    "end_date": "2030-07-01",
    "days": 30,
-   "forward_1m": 4.47688,
-   "avg_overnight": 4.46908,
-   "futures_implied": 4.52204,
-   "convexity_bp": 4.52,
+   "forward_1m": 4.48389,
+   "avg_overnight": 4.47607,
+   "futures_implied": 4.52899,
+   "convexity_bp": 4.51,
    "status": "market"
   },
   {
@@ -574,10 +574,10 @@
    "reset_date": "2030-07-01",
    "end_date": "2030-08-01",
    "days": 31,
-   "forward_1m": 4.47847,
-   "avg_overnight": 4.47037,
-   "futures_implied": 4.52583,
-   "convexity_bp": 4.74,
+   "forward_1m": 4.48383,
+   "avg_overnight": 4.47571,
+   "futures_implied": 4.53112,
+   "convexity_bp": 4.73,
    "status": "market"
   },
   {
@@ -585,9 +585,9 @@
    "reset_date": "2030-08-01",
    "end_date": "2030-09-01",
    "days": 31,
-   "forward_1m": 4.48036,
-   "avg_overnight": 4.47225,
-   "futures_implied": 4.52981,
+   "forward_1m": 4.485,
+   "avg_overnight": 4.47688,
+   "futures_implied": 4.53438,
    "convexity_bp": 4.94,
    "status": "market"
   },
@@ -596,10 +596,10 @@
    "reset_date": "2030-09-01",
    "end_date": "2030-10-01",
    "days": 30,
-   "forward_1m": 4.48263,
-   "avg_overnight": 4.4748,
-   "futures_implied": 4.53404,
-   "convexity_bp": 5.14,
+   "forward_1m": 4.48722,
+   "avg_overnight": 4.47937,
+   "futures_implied": 4.53856,
+   "convexity_bp": 5.13,
    "status": "market"
   },
   {
@@ -607,9 +607,9 @@
    "reset_date": "2030-10-01",
    "end_date": "2030-11-01",
    "days": 31,
-   "forward_1m": 4.48609,
-   "avg_overnight": 4.47799,
-   "futures_implied": 4.53982,
+   "forward_1m": 4.49091,
+   "avg_overnight": 4.48279,
+   "futures_implied": 4.54456,
    "convexity_bp": 5.37,
    "status": "market"
   },
@@ -618,10 +618,10 @@
    "reset_date": "2030-11-01",
    "end_date": "2030-12-01",
    "days": 30,
-   "forward_1m": 4.48846,
-   "avg_overnight": 4.48068,
-   "futures_implied": 4.54441,
-   "convexity_bp": 5.6,
+   "forward_1m": 4.49344,
+   "avg_overnight": 4.48564,
+   "futures_implied": 4.54932,
+   "convexity_bp": 5.59,
    "status": "market"
   },
   {
@@ -629,10 +629,10 @@
    "reset_date": "2030-12-01",
    "end_date": "2031-01-01",
    "days": 31,
-   "forward_1m": 4.49113,
-   "avg_overnight": 4.48298,
-   "futures_implied": 4.54931,
-   "convexity_bp": 5.82,
+   "forward_1m": 4.49612,
+   "avg_overnight": 4.48795,
+   "futures_implied": 4.55423,
+   "convexity_bp": 5.81,
    "status": "market"
   },
   {
@@ -640,10 +640,10 @@
    "reset_date": "2031-01-01",
    "end_date": "2031-02-01",
    "days": 31,
-   "forward_1m": 4.49382,
-   "avg_overnight": 4.4857,
-   "futures_implied": 4.55432,
-   "convexity_bp": 6.05,
+   "forward_1m": 4.49887,
+   "avg_overnight": 4.49073,
+   "futures_implied": 4.55929,
+   "convexity_bp": 6.04,
    "status": "market"
   },
   {
@@ -651,10 +651,10 @@
    "reset_date": "2031-02-01",
    "end_date": "2031-03-01",
    "days": 28,
-   "forward_1m": 4.49665,
-   "avg_overnight": 4.48935,
-   "futures_implied": 4.55934,
-   "convexity_bp": 6.27,
+   "forward_1m": 4.50198,
+   "avg_overnight": 4.49466,
+   "futures_implied": 4.56458,
+   "convexity_bp": 6.26,
    "status": "market"
   },
   {
@@ -662,10 +662,10 @@
    "reset_date": "2031-03-01",
    "end_date": "2031-04-01",
    "days": 31,
-   "forward_1m": 4.50268,
-   "avg_overnight": 4.49449,
-   "futures_implied": 4.5677,
-   "convexity_bp": 6.5,
+   "forward_1m": 4.50835,
+   "avg_overnight": 4.50014,
+   "futures_implied": 4.57329,
+   "convexity_bp": 6.49,
    "status": "market"
   },
   {
@@ -673,10 +673,10 @@
    "reset_date": "2031-04-01",
    "end_date": "2031-05-01",
    "days": 30,
-   "forward_1m": 4.50913,
-   "avg_overnight": 4.50124,
-   "futures_implied": 4.5766,
-   "convexity_bp": 6.75,
+   "forward_1m": 4.51469,
+   "avg_overnight": 4.50678,
+   "futures_implied": 4.58208,
+   "convexity_bp": 6.74,
    "status": "market"
   },
   {
@@ -684,10 +684,10 @@
    "reset_date": "2031-05-01",
    "end_date": "2031-06-01",
    "days": 31,
-   "forward_1m": 4.51664,
-   "avg_overnight": 4.50845,
-   "futures_implied": 4.5865,
-   "convexity_bp": 6.99,
+   "forward_1m": 4.52115,
+   "avg_overnight": 4.51295,
+   "futures_implied": 4.59093,
+   "convexity_bp": 6.98,
    "status": "market"
   },
   {
@@ -695,9 +695,9 @@
    "reset_date": "2031-06-01",
    "end_date": "2031-07-01",
    "days": 30,
-   "forward_1m": 4.52378,
-   "avg_overnight": 4.5158,
-   "futures_implied": 4.59601,
+   "forward_1m": 4.52651,
+   "avg_overnight": 4.51853,
+   "futures_implied": 4.59867,
    "convexity_bp": 7.22,
    "status": "market"
   },
@@ -706,9 +706,9 @@
    "reset_date": "2031-07-01",
    "end_date": "2031-08-01",
    "days": 31,
-   "forward_1m": 4.53192,
-   "avg_overnight": 4.52366,
-   "futures_implied": 4.60677,
+   "forward_1m": 4.5327,
+   "avg_overnight": 4.52444,
+   "futures_implied": 4.60747,
    "convexity_bp": 7.48,
    "status": "market"
   },
@@ -717,10 +717,10 @@
    "reset_date": "2031-08-01",
    "end_date": "2031-09-01",
    "days": 31,
-   "forward_1m": 4.5393,
-   "avg_overnight": 4.53101,
-   "futures_implied": 4.61671,
-   "convexity_bp": 7.74,
+   "forward_1m": 4.53892,
+   "avg_overnight": 4.53064,
+   "futures_implied": 4.61626,
+   "convexity_bp": 7.73,
    "status": "market"
   },
   {
@@ -728,10 +728,10 @@
    "reset_date": "2031-09-01",
    "end_date": "2031-10-01",
    "days": 30,
-   "forward_1m": 4.546,
-   "avg_overnight": 4.53793,
-   "futures_implied": 4.62592,
-   "convexity_bp": 7.99,
+   "forward_1m": 4.54544,
+   "avg_overnight": 4.53737,
+   "futures_implied": 4.62527,
+   "convexity_bp": 7.98,
    "status": "market"
   },
   {
@@ -739,9 +739,9 @@
    "reset_date": "2031-10-01",
    "end_date": "2031-11-01",
    "days": 31,
-   "forward_1m": 4.5539,
-   "avg_overnight": 4.54555,
-   "futures_implied": 4.63654,
+   "forward_1m": 4.55367,
+   "avg_overnight": 4.54533,
+   "futures_implied": 4.63623,
    "convexity_bp": 8.26,
    "status": "market"
   },
@@ -750,10 +750,10 @@
    "reset_date": "2031-11-01",
    "end_date": "2031-12-01",
    "days": 30,
-   "forward_1m": 4.56113,
-   "avg_overnight": 4.55306,
-   "futures_implied": 4.64624,
-   "convexity_bp": 8.51,
+   "forward_1m": 4.56123,
+   "avg_overnight": 4.55316,
+   "futures_implied": 4.64626,
+   "convexity_bp": 8.5,
    "status": "market"
   },
   {
@@ -761,10 +761,10 @@
    "reset_date": "2031-12-01",
    "end_date": "2032-01-01",
    "days": 31,
-   "forward_1m": 4.57082,
-   "avg_overnight": 4.56238,
-   "futures_implied": 4.65882,
-   "convexity_bp": 8.8,
+   "forward_1m": 4.57106,
+   "avg_overnight": 4.56262,
+   "futures_implied": 4.65897,
+   "convexity_bp": 8.79,
    "status": "market"
   },
   {
@@ -772,10 +772,10 @@
    "reset_date": "2032-01-01",
    "end_date": "2032-02-01",
    "days": 31,
-   "forward_1m": 4.57984,
-   "avg_overnight": 4.57142,
-   "futures_implied": 4.67046,
-   "convexity_bp": 9.06,
+   "forward_1m": 4.58002,
+   "avg_overnight": 4.5716,
+   "futures_implied": 4.67055,
+   "convexity_bp": 9.05,
    "status": "market"
   },
   {
@@ -783,10 +783,10 @@
    "reset_date": "2032-02-01",
    "end_date": "2032-03-01",
    "days": 29,
-   "forward_1m": 4.58876,
-   "avg_overnight": 4.58089,
+   "forward_1m": 4.58886,
+   "avg_overnight": 4.58099,
    "futures_implied": 4.6821,
-   "convexity_bp": 9.33,
+   "convexity_bp": 9.32,
    "status": "market"
   },
   {
@@ -794,10 +794,10 @@
    "reset_date": "2032-03-01",
    "end_date": "2032-04-01",
    "days": 31,
-   "forward_1m": 4.59895,
-   "avg_overnight": 4.59044,
-   "futures_implied": 4.69518,
-   "convexity_bp": 9.62,
+   "forward_1m": 4.599,
+   "avg_overnight": 4.5905,
+   "futures_implied": 4.69514,
+   "convexity_bp": 9.61,
    "status": "market"
   },
   {
@@ -805,10 +805,10 @@
    "reset_date": "2032-04-01",
    "end_date": "2032-05-01",
    "days": 30,
-   "forward_1m": 4.60717,
-   "avg_overnight": 4.59888,
-   "futures_implied": 4.70619,
-   "convexity_bp": 9.9,
+   "forward_1m": 4.60724,
+   "avg_overnight": 4.59895,
+   "futures_implied": 4.70617,
+   "convexity_bp": 9.89,
    "status": "market"
   },
   {
@@ -816,10 +816,10 @@
    "reset_date": "2032-05-01",
    "end_date": "2032-06-01",
    "days": 31,
-   "forward_1m": 4.61436,
-   "avg_overnight": 4.60582,
+   "forward_1m": 4.61445,
+   "avg_overnight": 4.60591,
    "futures_implied": 4.71605,
-   "convexity_bp": 10.17,
+   "convexity_bp": 10.16,
    "status": "market"
   },
   {
@@ -827,10 +827,10 @@
    "reset_date": "2032-06-01",
    "end_date": "2032-07-01",
    "days": 30,
-   "forward_1m": 4.62133,
-   "avg_overnight": 4.61304,
-   "futures_implied": 4.72607,
-   "convexity_bp": 10.47,
+   "forward_1m": 4.62143,
+   "avg_overnight": 4.61314,
+   "futures_implied": 4.72608,
+   "convexity_bp": 10.46,
    "status": "market"
   },
   {
@@ -838,10 +838,10 @@
    "reset_date": "2032-07-01",
    "end_date": "2032-08-01",
    "days": 31,
-   "forward_1m": 4.62861,
-   "avg_overnight": 4.62001,
+   "forward_1m": 4.62871,
+   "avg_overnight": 4.62011,
    "futures_implied": 4.73628,
-   "convexity_bp": 10.77,
+   "convexity_bp": 10.76,
    "status": "market"
   },
   {
@@ -849,10 +849,10 @@
    "reset_date": "2032-08-01",
    "end_date": "2032-09-01",
    "days": 31,
-   "forward_1m": 4.6364,
-   "avg_overnight": 4.6277,
+   "forward_1m": 4.6365,
+   "avg_overnight": 4.6278,
    "futures_implied": 4.74692,
-   "convexity_bp": 11.05,
+   "convexity_bp": 11.04,
    "status": "market"
   },
   {
@@ -860,10 +860,10 @@
    "reset_date": "2032-09-01",
    "end_date": "2032-10-01",
    "days": 30,
-   "forward_1m": 4.64513,
-   "avg_overnight": 4.63676,
+   "forward_1m": 4.64522,
+   "avg_overnight": 4.63685,
    "futures_implied": 4.7587,
-   "convexity_bp": 11.36,
+   "convexity_bp": 11.35,
    "status": "market"
   },
   {
@@ -871,10 +871,10 @@
    "reset_date": "2032-10-01",
    "end_date": "2032-11-01",
    "days": 31,
-   "forward_1m": 4.65411,
-   "avg_overnight": 4.64546,
+   "forward_1m": 4.65421,
+   "avg_overnight": 4.64556,
    "futures_implied": 4.77071,
-   "convexity_bp": 11.66,
+   "convexity_bp": 11.65,
    "status": "market"
   },
   {
@@ -882,10 +882,10 @@
    "reset_date": "2032-11-01",
    "end_date": "2032-12-01",
    "days": 30,
-   "forward_1m": 4.66163,
-   "avg_overnight": 4.65318,
+   "forward_1m": 4.66173,
+   "avg_overnight": 4.65328,
    "futures_implied": 4.78128,
-   "convexity_bp": 11.97,
+   "convexity_bp": 11.96,
    "status": "market"
   },
   {
@@ -893,10 +893,10 @@
    "reset_date": "2032-12-01",
    "end_date": "2033-01-01",
    "days": 31,
-   "forward_1m": 4.66872,
-   "avg_overnight": 4.65995,
+   "forward_1m": 4.66882,
+   "avg_overnight": 4.66005,
    "futures_implied": 4.79149,
-   "convexity_bp": 12.28,
+   "convexity_bp": 12.27,
    "status": "market"
   },
   {
@@ -904,10 +904,10 @@
    "reset_date": "2033-01-01",
    "end_date": "2033-02-01",
    "days": 31,
-   "forward_1m": 4.67499,
-   "avg_overnight": 4.66622,
+   "forward_1m": 4.67509,
+   "avg_overnight": 4.66632,
    "futures_implied": 4.80069,
-   "convexity_bp": 12.57,
+   "convexity_bp": 12.56,
    "status": "market"
   },
   {
@@ -915,10 +915,10 @@
    "reset_date": "2033-02-01",
    "end_date": "2033-03-01",
    "days": 28,
-   "forward_1m": 4.68197,
-   "avg_overnight": 4.6741,
+   "forward_1m": 4.68208,
+   "avg_overnight": 4.6742,
    "futures_implied": 4.81095,
-   "convexity_bp": 12.9,
+   "convexity_bp": 12.89,
    "status": "market"
   },
   {
@@ -926,10 +926,10 @@
    "reset_date": "2033-03-01",
    "end_date": "2033-04-01",
    "days": 31,
-   "forward_1m": 4.69131,
-   "avg_overnight": 4.6824,
+   "forward_1m": 4.69142,
+   "avg_overnight": 4.68251,
    "futures_implied": 4.82348,
-   "convexity_bp": 13.22,
+   "convexity_bp": 13.21,
    "status": "market"
   },
   {
@@ -937,10 +937,10 @@
    "reset_date": "2033-04-01",
    "end_date": "2033-05-01",
    "days": 30,
-   "forward_1m": 4.69952,
-   "avg_overnight": 4.69098,
+   "forward_1m": 4.69963,
+   "avg_overnight": 4.69108,
    "futures_implied": 4.8348,
-   "convexity_bp": 13.53,
+   "convexity_bp": 13.52,
    "status": "market"
   },
   {
@@ -948,10 +948,10 @@
    "reset_date": "2033-05-01",
    "end_date": "2033-06-01",
    "days": 31,
-   "forward_1m": 4.70776,
-   "avg_overnight": 4.69884,
+   "forward_1m": 4.70786,
+   "avg_overnight": 4.69895,
    "futures_implied": 4.84609,
-   "convexity_bp": 13.83,
+   "convexity_bp": 13.82,
    "status": "market"
   },
   {
@@ -959,10 +959,10 @@
    "reset_date": "2033-06-01",
    "end_date": "2033-07-01",
    "days": 30,
-   "forward_1m": 4.71515,
-   "avg_overnight": 4.70652,
+   "forward_1m": 4.71526,
+   "avg_overnight": 4.70663,
    "futures_implied": 4.85675,
-   "convexity_bp": 14.16,
+   "convexity_bp": 14.15,
    "status": "market"
   },
   {
@@ -970,10 +970,10 @@
    "reset_date": "2033-07-01",
    "end_date": "2033-08-01",
    "days": 31,
-   "forward_1m": 4.72232,
-   "avg_overnight": 4.71341,
+   "forward_1m": 4.72243,
+   "avg_overnight": 4.71352,
    "futures_implied": 4.86719,
-   "convexity_bp": 14.49,
+   "convexity_bp": 14.48,
    "status": "market"
   },
   {
@@ -981,10 +981,10 @@
    "reset_date": "2033-08-01",
    "end_date": "2033-09-01",
    "days": 31,
-   "forward_1m": 4.72919,
-   "avg_overnight": 4.72013,
+   "forward_1m": 4.7293,
+   "avg_overnight": 4.72024,
    "futures_implied": 4.87739,
-   "convexity_bp": 14.82,
+   "convexity_bp": 14.81,
    "status": "market"
   },
   {
@@ -992,10 +992,10 @@
    "reset_date": "2033-09-01",
    "end_date": "2033-10-01",
    "days": 30,
-   "forward_1m": 4.73568,
-   "avg_overnight": 4.72698,
+   "forward_1m": 4.73579,
+   "avg_overnight": 4.72709,
    "futures_implied": 4.88727,
-   "convexity_bp": 15.16,
+   "convexity_bp": 15.15,
    "status": "market"
   },
   {
@@ -1003,10 +1003,10 @@
    "reset_date": "2033-10-01",
    "end_date": "2033-11-01",
    "days": 31,
-   "forward_1m": 4.74277,
-   "avg_overnight": 4.73374,
+   "forward_1m": 4.74288,
+   "avg_overnight": 4.73385,
    "futures_implied": 4.89763,
-   "convexity_bp": 15.49,
+   "convexity_bp": 15.48,
    "status": "market"
   },
   {
@@ -1014,10 +1014,10 @@
    "reset_date": "2033-11-01",
    "end_date": "2033-12-01",
    "days": 30,
-   "forward_1m": 4.75048,
-   "avg_overnight": 4.74174,
+   "forward_1m": 4.75059,
+   "avg_overnight": 4.74185,
    "futures_implied": 4.90908,
-   "convexity_bp": 15.86,
+   "convexity_bp": 15.85,
    "status": "market"
   },
   {
@@ -1025,10 +1025,10 @@
    "reset_date": "2033-12-01",
    "end_date": "2034-01-01",
    "days": 31,
-   "forward_1m": 4.75791,
-   "avg_overnight": 4.74883,
+   "forward_1m": 4.75802,
+   "avg_overnight": 4.74894,
    "futures_implied": 4.92008,
-   "convexity_bp": 16.22,
+   "convexity_bp": 16.21,
    "status": "market"
   },
   {
@@ -1036,10 +1036,10 @@
    "reset_date": "2034-01-01",
    "end_date": "2034-02-01",
    "days": 31,
-   "forward_1m": 4.76278,
-   "avg_overnight": 4.75367,
+   "forward_1m": 4.76289,
+   "avg_overnight": 4.75379,
    "futures_implied": 4.92821,
-   "convexity_bp": 16.54,
+   "convexity_bp": 16.53,
    "status": "market"
   },
   {
@@ -1047,10 +1047,10 @@
    "reset_date": "2034-02-01",
    "end_date": "2034-03-01",
    "days": 28,
-   "forward_1m": 4.76444,
-   "avg_overnight": 4.75629,
+   "forward_1m": 4.76456,
+   "avg_overnight": 4.7564,
    "futures_implied": 4.93342,
-   "convexity_bp": 16.9,
+   "convexity_bp": 16.89,
    "status": "market"
   },
   {
@@ -1058,10 +1058,10 @@
    "reset_date": "2034-03-01",
    "end_date": "2034-04-01",
    "days": 31,
-   "forward_1m": 4.76593,
-   "avg_overnight": 4.75673,
+   "forward_1m": 4.76604,
+   "avg_overnight": 4.75685,
    "futures_implied": 4.93831,
-   "convexity_bp": 17.24,
+   "convexity_bp": 17.23,
    "status": "market"
   },
   {
@@ -1069,10 +1069,10 @@
    "reset_date": "2034-04-01",
    "end_date": "2034-05-01",
    "days": 30,
-   "forward_1m": 4.76709,
-   "avg_overnight": 4.7583,
+   "forward_1m": 4.76721,
+   "avg_overnight": 4.75841,
    "futures_implied": 4.94259,
-   "convexity_bp": 17.55,
+   "convexity_bp": 17.54,
    "status": "market"
   },
   {
@@ -1080,10 +1080,10 @@
    "reset_date": "2034-05-01",
    "end_date": "2034-06-01",
    "days": 31,
-   "forward_1m": 4.77266,
-   "avg_overnight": 4.7635,
+   "forward_1m": 4.77278,
+   "avg_overnight": 4.76362,
    "futures_implied": 4.9519,
-   "convexity_bp": 17.92,
+   "convexity_bp": 17.91,
    "status": "market"
   },
   {
@@ -1091,10 +1091,10 @@
    "reset_date": "2034-06-01",
    "end_date": "2034-07-01",
    "days": 30,
-   "forward_1m": 4.78028,
-   "avg_overnight": 4.77142,
+   "forward_1m": 4.7804,
+   "avg_overnight": 4.77154,
    "futures_implied": 4.96314,
-   "convexity_bp": 18.29,
+   "convexity_bp": 18.27,
    "status": "market"
   },
   {
@@ -1102,10 +1102,10 @@
    "reset_date": "2034-07-01",
    "end_date": "2034-08-01",
    "days": 31,
-   "forward_1m": 4.78727,
-   "avg_overnight": 4.77803,
+   "forward_1m": 4.78739,
+   "avg_overnight": 4.77815,
    "futures_implied": 4.97365,
-   "convexity_bp": 18.64,
+   "convexity_bp": 18.63,
    "status": "market"
   },
   {
@@ -1113,10 +1113,10 @@
    "reset_date": "2034-08-01",
    "end_date": "2034-09-01",
    "days": 31,
-   "forward_1m": 4.79013,
-   "avg_overnight": 4.78085,
+   "forward_1m": 4.79025,
+   "avg_overnight": 4.78096,
    "futures_implied": 4.98049,
-   "convexity_bp": 19.04,
+   "convexity_bp": 19.02,
    "status": "market"
   },
   {
@@ -1124,10 +1124,10 @@
    "reset_date": "2034-09-01",
    "end_date": "2034-10-01",
    "days": 30,
-   "forward_1m": 4.7878,
-   "avg_overnight": 4.77893,
+   "forward_1m": 4.78792,
+   "avg_overnight": 4.77905,
    "futures_implied": 4.98182,
-   "convexity_bp": 19.4,
+   "convexity_bp": 19.39,
    "status": "market"
   },
   {
@@ -1135,10 +1135,10 @@
    "reset_date": "2034-10-01",
    "end_date": "2034-11-01",
    "days": 31,
-   "forward_1m": 4.78704,
-   "avg_overnight": 4.77782,
+   "forward_1m": 4.78716,
+   "avg_overnight": 4.77795,
    "futures_implied": 4.98465,
-   "convexity_bp": 19.76,
+   "convexity_bp": 19.75,
    "status": "market"
   },
   {
@@ -1146,10 +1146,10 @@
    "reset_date": "2034-11-01",
    "end_date": "2034-12-01",
    "days": 30,
-   "forward_1m": 4.79203,
-   "avg_overnight": 4.78308,
+   "forward_1m": 4.79215,
+   "avg_overnight": 4.7832,
    "futures_implied": 4.99345,
-   "convexity_bp": 20.14,
+   "convexity_bp": 20.13,
    "status": "market"
   },
   {
@@ -1157,10 +1157,10 @@
    "reset_date": "2034-12-01",
    "end_date": "2035-01-01",
    "days": 31,
-   "forward_1m": 4.80416,
-   "avg_overnight": 4.79494,
+   "forward_1m": 4.80428,
+   "avg_overnight": 4.79506,
    "futures_implied": 5.00934,
-   "convexity_bp": 20.52,
+   "convexity_bp": 20.51,
    "status": "market"
   },
   {
@@ -1168,10 +1168,10 @@
    "reset_date": "2035-01-01",
    "end_date": "2035-02-01",
    "days": 31,
-   "forward_1m": 4.81686,
-   "avg_overnight": 4.80753,
+   "forward_1m": 4.81699,
+   "avg_overnight": 4.80766,
    "futures_implied": 5.02571,
-   "convexity_bp": 20.88,
+   "convexity_bp": 20.87,
    "status": "market"
   },
   {
@@ -1179,10 +1179,10 @@
    "reset_date": "2035-02-01",
    "end_date": "2035-03-01",
    "days": 28,
-   "forward_1m": 4.82385,
-   "avg_overnight": 4.81549,
+   "forward_1m": 4.82398,
+   "avg_overnight": 4.81561,
    "futures_implied": 5.03649,
-   "convexity_bp": 21.26,
+   "convexity_bp": 21.25,
    "status": "market"
   },
   {
@@ -1190,10 +1190,10 @@
    "reset_date": "2035-03-01",
    "end_date": "2035-04-01",
    "days": 31,
-   "forward_1m": 4.82546,
-   "avg_overnight": 4.81612,
+   "forward_1m": 4.82559,
+   "avg_overnight": 4.81625,
    "futures_implied": 5.04196,
-   "convexity_bp": 21.65,
+   "convexity_bp": 21.64,
    "status": "market"
   },
   {
@@ -1201,10 +1201,10 @@
    "reset_date": "2035-04-01",
    "end_date": "2035-05-01",
    "days": 30,
-   "forward_1m": 4.82246,
-   "avg_overnight": 4.81338,
+   "forward_1m": 4.82259,
+   "avg_overnight": 4.81351,
    "futures_implied": 5.04261,
-   "convexity_bp": 22.01,
+   "convexity_bp": 22.0,
    "status": "market"
   },
   {
@@ -1212,10 +1212,10 @@
    "reset_date": "2035-05-01",
    "end_date": "2035-06-01",
    "days": 31,
-   "forward_1m": 4.82181,
-   "avg_overnight": 4.81246,
+   "forward_1m": 4.82194,
+   "avg_overnight": 4.81259,
    "futures_implied": 5.04598,
-   "convexity_bp": 22.42,
+   "convexity_bp": 22.4,
    "status": "market"
   },
   {
@@ -1223,10 +1223,10 @@
    "reset_date": "2035-06-01",
    "end_date": "2035-07-01",
    "days": 30,
-   "forward_1m": 4.82465,
-   "avg_overnight": 4.8156,
+   "forward_1m": 4.82478,
+   "avg_overnight": 4.81573,
    "futures_implied": 5.05275,
-   "convexity_bp": 22.81,
+   "convexity_bp": 22.8,
    "status": "market"
   },
   {
@@ -1234,10 +1234,10 @@
    "reset_date": "2035-07-01",
    "end_date": "2035-08-01",
    "days": 31,
-   "forward_1m": 4.83018,
-   "avg_overnight": 4.82076,
+   "forward_1m": 4.83031,
+   "avg_overnight": 4.82089,
    "futures_implied": 5.06218,
-   "convexity_bp": 23.2,
+   "convexity_bp": 23.19,
    "status": "market"
   },
   {
@@ -1245,10 +1245,10 @@
    "reset_date": "2035-08-01",
    "end_date": "2035-09-01",
    "days": 31,
-   "forward_1m": 4.83488,
-   "avg_overnight": 4.82542,
+   "forward_1m": 4.83501,
+   "avg_overnight": 4.82555,
    "futures_implied": 5.07099,
-   "convexity_bp": 23.61,
+   "convexity_bp": 23.6,
    "status": "market"
   },
   {
@@ -1256,10 +1256,10 @@
    "reset_date": "2035-09-01",
    "end_date": "2035-10-01",
    "days": 30,
-   "forward_1m": 4.83743,
-   "avg_overnight": 4.82835,
+   "forward_1m": 4.83756,
+   "avg_overnight": 4.82848,
    "futures_implied": 5.07705,
-   "convexity_bp": 23.96,
+   "convexity_bp": 23.95,
    "status": "market"
   },
   {
@@ -1267,10 +1267,10 @@
    "reset_date": "2035-10-01",
    "end_date": "2035-11-01",
    "days": 31,
-   "forward_1m": 4.84276,
-   "avg_overnight": 4.83333,
+   "forward_1m": 4.84289,
+   "avg_overnight": 4.83346,
    "futures_implied": 5.08677,
-   "convexity_bp": 24.4,
+   "convexity_bp": 24.39,
    "status": "market"
   },
   {
@@ -1278,10 +1278,10 @@
    "reset_date": "2035-11-01",
    "end_date": "2035-12-01",
    "days": 30,
-   "forward_1m": 4.85115,
-   "avg_overnight": 4.84205,
+   "forward_1m": 4.85128,
+   "avg_overnight": 4.84218,
    "futures_implied": 5.09913,
-   "convexity_bp": 24.8,
+   "convexity_bp": 24.78,
    "status": "market"
   },
   {
@@ -1289,10 +1289,10 @@
    "reset_date": "2035-12-01",
    "end_date": "2036-01-01",
    "days": 31,
-   "forward_1m": 4.86303,
-   "avg_overnight": 4.8535,
+   "forward_1m": 4.86316,
+   "avg_overnight": 4.85363,
    "futures_implied": 5.11485,
-   "convexity_bp": 25.18,
+   "convexity_bp": 25.17,
    "status": "market"
   },
   {
@@ -1300,10 +1300,10 @@
    "reset_date": "2036-01-01",
    "end_date": "2036-02-01",
    "days": 31,
-   "forward_1m": 4.87537,
-   "avg_overnight": 4.86581,
+   "forward_1m": 4.8755,
+   "avg_overnight": 4.86594,
    "futures_implied": 5.13141,
-   "convexity_bp": 25.6,
+   "convexity_bp": 25.59,
    "status": "market"
   },
   {
@@ -1311,10 +1311,10 @@
    "reset_date": "2036-02-01",
    "end_date": "2036-03-01",
    "days": 29,
-   "forward_1m": 4.88243,
-   "avg_overnight": 4.87352,
+   "forward_1m": 4.88256,
+   "avg_overnight": 4.87366,
    "futures_implied": 5.14263,
-   "convexity_bp": 26.02,
+   "convexity_bp": 26.01,
    "status": "market"
   },
   {
@@ -1322,10 +1322,10 @@
    "reset_date": "2036-03-01",
    "end_date": "2036-04-01",
    "days": 31,
-   "forward_1m": 4.88439,
-   "avg_overnight": 4.87476,
+   "forward_1m": 4.88453,
+   "avg_overnight": 4.87489,
    "futures_implied": 5.14848,
-   "convexity_bp": 26.41,
+   "convexity_bp": 26.4,
    "status": "market"
   },
   {
@@ -1333,10 +1333,10 @@
    "reset_date": "2036-04-01",
    "end_date": "2036-05-01",
    "days": 30,
-   "forward_1m": 4.88083,
-   "avg_overnight": 4.87159,
+   "forward_1m": 4.88096,
+   "avg_overnight": 4.87172,
    "futures_implied": 5.1492,
-   "convexity_bp": 26.84,
+   "convexity_bp": 26.82,
    "status": "market"
   },
   {
@@ -1344,10 +1344,10 @@
    "reset_date": "2036-05-01",
    "end_date": "2036-06-01",
    "days": 31,
-   "forward_1m": 4.87581,
-   "avg_overnight": 4.86627,
+   "forward_1m": 4.87594,
+   "avg_overnight": 4.8664,
    "futures_implied": 5.14827,
-   "convexity_bp": 27.25,
+   "convexity_bp": 27.23,
    "status": "market"
   },
   {
@@ -1355,10 +1355,10 @@
    "reset_date": "2036-06-01",
    "end_date": "2036-07-01",
    "days": 30,
-   "forward_1m": 4.86987,
-   "avg_overnight": 4.86063,
+   "forward_1m": 4.87001,
+   "avg_overnight": 4.86077,
    "futures_implied": 5.14622,
-   "convexity_bp": 27.63,
+   "convexity_bp": 27.62,
    "status": "market"
   },
   {
@@ -1366,10 +1366,10 @@
    "reset_date": "2036-07-01",
    "end_date": "2036-08-01",
    "days": 31,
-   "forward_1m": 4.86997,
-   "avg_overnight": 4.86044,
+   "forward_1m": 4.87011,
+   "avg_overnight": 4.86057,
    "futures_implied": 5.14649,
-   "convexity_bp": 27.65,
+   "convexity_bp": 27.64,
    "status": "extrapolated"
   },
   {
@@ -1377,10 +1377,10 @@
    "reset_date": "2036-08-01",
    "end_date": "2036-09-01",
    "days": 31,
-   "forward_1m": 4.86997,
-   "avg_overnight": 4.86044,
+   "forward_1m": 4.87011,
+   "avg_overnight": 4.86057,
    "futures_implied": 5.14649,
-   "convexity_bp": 27.65,
+   "convexity_bp": 27.64,
    "status": "extrapolated"
   },
   {
@@ -1388,10 +1388,10 @@
    "reset_date": "2036-09-01",
    "end_date": "2036-10-01",
    "days": 30,
-   "forward_1m": 4.8697,
-   "avg_overnight": 4.86044,
+   "forward_1m": 4.86984,
+   "avg_overnight": 4.86057,
    "futures_implied": 5.14618,
-   "convexity_bp": 27.65,
+   "convexity_bp": 27.63,
    "status": "extrapolated"
   },
   {
@@ -1399,10 +1399,10 @@
    "reset_date": "2036-10-01",
    "end_date": "2036-11-01",
    "days": 31,
-   "forward_1m": 4.86997,
-   "avg_overnight": 4.86044,
+   "forward_1m": 4.87011,
+   "avg_overnight": 4.86057,
    "futures_implied": 5.14649,
-   "convexity_bp": 27.65,
+   "convexity_bp": 27.64,
    "status": "extrapolated"
   },
   {
@@ -1410,10 +1410,10 @@
    "reset_date": "2036-11-01",
    "end_date": "2036-12-01",
    "days": 30,
-   "forward_1m": 4.86963,
-   "avg_overnight": 4.86044,
+   "forward_1m": 4.86977,
+   "avg_overnight": 4.86057,
    "futures_implied": 5.14611,
-   "convexity_bp": 27.65,
+   "convexity_bp": 27.63,
    "status": "extrapolated"
   },
   {
@@ -1421,10 +1421,10 @@
    "reset_date": "2036-12-01",
    "end_date": "2037-01-01",
    "days": 31,
-   "forward_1m": 4.87002,
-   "avg_overnight": 4.86044,
+   "forward_1m": 4.87015,
+   "avg_overnight": 4.86057,
    "futures_implied": 5.14654,
-   "convexity_bp": 27.65,
+   "convexity_bp": 27.64,
    "status": "extrapolated"
   }
  ]
