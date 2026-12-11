@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-10",
  "stats": {
   "instruments": 60,
-  "max_abs_residual_bp": 0.564,
-  "rms_residual_bp": 0.219,
-  "max_abs_residual_liquid_bp": 0.516,
+  "max_abs_residual_bp": 0.715,
+  "rms_residual_bp": 0.218,
+  "max_abs_residual_liquid_bp": 0.715,
   "last_contract_end": "2036-06-18"
  },
  "instruments": [
@@ -13,48 +13,48 @@
    "product": "SR3",
    "ref_start": "2026-09-16",
    "ref_end": "2026-12-16",
-   "settle": 96.0575,
-   "implied_rate": 3.9425,
+   "settle": 96.06,
+   "implied_rate": 3.94,
    "convexity_bp": 0.0,
-   "model_rate": 3.94236,
-   "residual_bp": -0.014,
-   "open_interest": 1342235
+   "model_rate": 3.94128,
+   "residual_bp": 0.128,
+   "open_interest": 1337078
   },
   {
    "contract": "SR3 OCT 26",
    "product": "SR3",
    "ref_start": "2026-10-21",
    "ref_end": "2027-01-20",
-   "settle": 95.9375,
-   "implied_rate": 4.0625,
+   "settle": 95.94,
+   "implied_rate": 4.06,
    "convexity_bp": 0.0,
-   "model_rate": 4.0642,
-   "residual_bp": 0.17,
-   "open_interest": 9248
+   "model_rate": 4.06037,
+   "residual_bp": 0.037,
+   "open_interest": 9247
   },
   {
    "contract": "SR3 NOV 26",
    "product": "SR3",
    "ref_start": "2026-11-18",
    "ref_end": "2027-02-17",
-   "settle": 95.82,
-   "implied_rate": 4.18,
+   "settle": 95.8225,
+   "implied_rate": 4.1775,
    "convexity_bp": 0.0,
-   "model_rate": 4.18401,
-   "residual_bp": 0.401,
-   "open_interest": 2365
+   "model_rate": 4.18138,
+   "residual_bp": 0.388,
+   "open_interest": 2348
   },
   {
    "contract": "SR1 DEC 26",
    "product": "SR1",
    "ref_start": "2026-12-01",
    "ref_end": "2027-01-01",
-   "settle": 95.89,
-   "implied_rate": 4.11,
+   "settle": 95.8975,
+   "implied_rate": 4.1025,
    "convexity_bp": 0.0,
-   "model_rate": 4.11282,
-   "residual_bp": 0.282,
-   "open_interest": 404641
+   "model_rate": 4.10602,
+   "residual_bp": 0.352,
+   "open_interest": 404432
   },
   {
    "contract": "SR3 DEC 26",
@@ -64,21 +64,21 @@
    "settle": 95.7025,
    "implied_rate": 4.2975,
    "convexity_bp": 0.0,
-   "model_rate": 4.29497,
-   "residual_bp": -0.253,
-   "open_interest": 1820067
+   "model_rate": 4.29597,
+   "residual_bp": -0.153,
+   "open_interest": 1823356
   },
   {
    "contract": "SR1 JAN 27",
    "product": "SR1",
    "ref_start": "2027-01-01",
    "ref_end": "2027-02-01",
-   "settle": 95.79,
-   "implied_rate": 4.21,
+   "settle": 95.795,
+   "implied_rate": 4.205,
    "convexity_bp": 0.0,
-   "model_rate": 4.20547,
-   "residual_bp": -0.453,
-   "open_interest": 281400
+   "model_rate": 4.20035,
+   "residual_bp": -0.465,
+   "open_interest": 291459
   },
   {
    "contract": "SR3 JAN 27",
@@ -88,21 +88,21 @@
    "settle": 95.575,
    "implied_rate": 4.425,
    "convexity_bp": 0.02,
-   "model_rate": 4.42382,
-   "residual_bp": -0.118,
-   "open_interest": 3701
+   "model_rate": 4.42509,
+   "residual_bp": 0.009,
+   "open_interest": 3742
   },
   {
    "contract": "SR1 FEB 27",
    "product": "SR1",
    "ref_start": "2027-02-01",
    "ref_end": "2027-03-01",
-   "settle": 95.65,
-   "implied_rate": 4.35,
+   "settle": 95.64,
+   "implied_rate": 4.36,
    "convexity_bp": 0.01,
-   "model_rate": 4.35183,
-   "residual_bp": 0.183,
-   "open_interest": 214896
+   "model_rate": 4.36006,
+   "residual_bp": 0.006,
+   "open_interest": 223447
   },
   {
    "contract": "SR3 FEB 27",
@@ -112,9 +112,9 @@
    "settle": 95.495,
    "implied_rate": 4.505,
    "convexity_bp": 0.03,
-   "model_rate": 4.50974,
-   "residual_bp": 0.474,
-   "open_interest": 1554
+   "model_rate": 4.50786,
+   "residual_bp": 0.286,
+   "open_interest": 1604
   },
   {
    "contract": "SR1 MAR 27",
@@ -124,44 +124,44 @@
    "settle": 95.57,
    "implied_rate": 4.43,
    "convexity_bp": 0.03,
-   "model_rate": 4.42777,
-   "residual_bp": -0.223,
-   "open_interest": 84207
+   "model_rate": 4.4292,
+   "residual_bp": -0.08,
+   "open_interest": 85002
   },
   {
    "contract": "SR3 MAR 27",
    "product": "SR3",
    "ref_start": "2027-03-17",
    "ref_end": "2027-06-16",
-   "settle": 95.4,
-   "implied_rate": 4.6,
-   "convexity_bp": 0.06,
-   "model_rate": 4.59545,
-   "residual_bp": -0.455,
-   "open_interest": 1342455
+   "settle": 95.41,
+   "implied_rate": 4.59,
+   "convexity_bp": 0.05,
+   "model_rate": 4.58871,
+   "residual_bp": -0.129,
+   "open_interest": 1325766
   },
   {
    "contract": "SR1 APR 27",
    "product": "SR1",
    "ref_start": "2027-04-01",
    "ref_end": "2027-05-01",
-   "settle": 95.475,
-   "implied_rate": 4.525,
+   "settle": 95.48,
+   "implied_rate": 4.52,
    "convexity_bp": 0.05,
-   "model_rate": 4.52559,
-   "residual_bp": 0.059,
-   "open_interest": 93773
+   "model_rate": 4.51882,
+   "residual_bp": -0.118,
+   "open_interest": 102540
   },
   {
    "contract": "SR3 APR 27",
    "product": "SR3",
    "ref_start": "2027-04-21",
    "ref_end": "2027-07-21",
-   "settle": 95.33,
-   "implied_rate": 4.67,
+   "settle": 95.34,
+   "implied_rate": 4.66,
    "convexity_bp": 0.09,
-   "model_rate": 4.67258,
-   "residual_bp": 0.258,
+   "model_rate": 4.66356,
+   "residual_bp": 0.356,
    "open_interest": 250
   },
   {
@@ -169,23 +169,23 @@
    "product": "SR1",
    "ref_start": "2027-05-01",
    "ref_end": "2027-06-01",
-   "settle": 95.395,
-   "implied_rate": 4.605,
-   "convexity_bp": 0.08,
-   "model_rate": 4.60392,
-   "residual_bp": -0.108,
-   "open_interest": 88460
+   "settle": 95.4,
+   "implied_rate": 4.6,
+   "convexity_bp": 0.07,
+   "model_rate": 4.59786,
+   "residual_bp": -0.214,
+   "open_interest": 91409
   },
   {
    "contract": "SR3 MAY 27",
    "product": "SR3",
    "ref_start": "2027-05-19",
    "ref_end": "2027-08-18",
-   "settle": 95.285,
-   "implied_rate": 4.715,
+   "settle": 95.295,
+   "implied_rate": 4.705,
    "convexity_bp": 0.12,
-   "model_rate": 4.72064,
-   "residual_bp": 0.564,
+   "model_rate": 4.7092,
+   "residual_bp": 0.42,
    "open_interest": 116
   },
   {
@@ -193,131 +193,131 @@
    "product": "SR1",
    "ref_start": "2027-06-01",
    "ref_end": "2027-07-01",
-   "settle": 95.32,
-   "implied_rate": 4.68,
+   "settle": 95.33,
+   "implied_rate": 4.67,
    "convexity_bp": 0.11,
-   "model_rate": 4.68055,
-   "residual_bp": 0.055,
-   "open_interest": 35850
+   "model_rate": 4.67015,
+   "residual_bp": 0.015,
+   "open_interest": 36236
   },
   {
    "contract": "SR3 JUN 27",
    "product": "SR3",
    "ref_start": "2027-06-16",
    "ref_end": "2027-09-15",
-   "settle": 95.24,
-   "implied_rate": 4.76,
+   "settle": 95.25,
+   "implied_rate": 4.75,
    "convexity_bp": 0.16,
-   "model_rate": 4.75658,
-   "residual_bp": -0.342,
-   "open_interest": 1388429
+   "model_rate": 4.74285,
+   "residual_bp": -0.715,
+   "open_interest": 1475007
   },
   {
    "contract": "SR1 JUL 27",
    "product": "SR1",
    "ref_start": "2027-07-01",
    "ref_end": "2027-08-01",
-   "settle": 95.28,
-   "implied_rate": 4.72,
+   "settle": 95.295,
+   "implied_rate": 4.705,
    "convexity_bp": 0.14,
-   "model_rate": 4.7164,
-   "residual_bp": -0.36,
-   "open_interest": 46605
+   "model_rate": 4.7039,
+   "residual_bp": -0.11,
+   "open_interest": 46484
   },
   {
    "contract": "SR1 AUG 27",
    "product": "SR1",
    "ref_start": "2027-08-01",
    "ref_end": "2027-09-01",
-   "settle": 95.26,
-   "implied_rate": 4.74,
-   "convexity_bp": 0.19,
-   "model_rate": 4.74268,
-   "residual_bp": 0.268,
-   "open_interest": 45083
+   "settle": 95.275,
+   "implied_rate": 4.725,
+   "convexity_bp": 0.18,
+   "model_rate": 4.72793,
+   "residual_bp": 0.293,
+   "open_interest": 46553
   },
   {
    "contract": "SR1 SEP 27",
    "product": "SR1",
    "ref_start": "2027-09-01",
    "ref_end": "2027-10-01",
-   "settle": 95.24,
-   "implied_rate": 4.76,
-   "convexity_bp": 0.24,
-   "model_rate": 4.75716,
-   "residual_bp": -0.284,
-   "open_interest": 8997
+   "settle": 95.265,
+   "implied_rate": 4.735,
+   "convexity_bp": 0.23,
+   "model_rate": 4.73572,
+   "residual_bp": 0.072,
+   "open_interest": 9254
   },
   {
    "contract": "SR3 SEP 27",
    "product": "SR3",
    "ref_start": "2027-09-15",
    "ref_end": "2027-12-15",
-   "settle": 95.22,
-   "implied_rate": 4.78,
+   "settle": 95.25,
+   "implied_rate": 4.75,
    "convexity_bp": 0.31,
-   "model_rate": 4.78516,
-   "residual_bp": 0.516,
-   "open_interest": 1123443
+   "model_rate": 4.75049,
+   "residual_bp": 0.049,
+   "open_interest": 1125237
   },
   {
    "contract": "SR1 OCT 27",
    "product": "SR1",
    "ref_start": "2027-10-01",
    "ref_end": "2027-11-01",
-   "settle": 95.23,
-   "implied_rate": 4.77,
-   "convexity_bp": 0.29,
-   "model_rate": 4.76849,
-   "residual_bp": -0.151,
-   "open_interest": 12971
+   "settle": 95.26,
+   "implied_rate": 4.74,
+   "convexity_bp": 0.28,
+   "model_rate": 4.73902,
+   "residual_bp": -0.098,
+   "open_interest": 13226
   },
   {
    "contract": "SR1 NOV 27",
    "product": "SR1",
    "ref_start": "2027-11-01",
    "ref_end": "2027-12-01",
-   "settle": 95.25,
-   "implied_rate": 4.75,
-   "convexity_bp": 0.35,
-   "model_rate": 4.74744,
-   "residual_bp": -0.256,
-   "open_interest": 11129
+   "settle": 95.29,
+   "implied_rate": 4.71,
+   "convexity_bp": 0.34,
+   "model_rate": 4.70899,
+   "residual_bp": -0.101,
+   "open_interest": 11889
   },
   {
    "contract": "SR1 DEC 27",
    "product": "SR1",
    "ref_start": "2027-12-01",
    "ref_end": "2028-01-01",
-   "settle": 95.27,
-   "implied_rate": 4.73,
+   "settle": 95.32,
+   "implied_rate": 4.68,
    "convexity_bp": 0.41,
-   "model_rate": 4.73245,
-   "residual_bp": 0.245,
-   "open_interest": 1818
+   "model_rate": 4.68467,
+   "residual_bp": 0.467,
+   "open_interest": 1865
   },
   {
    "contract": "SR3 DEC 27",
    "product": "SR3",
    "ref_start": "2027-12-15",
    "ref_end": "2028-03-15",
-   "settle": 95.275,
-   "implied_rate": 4.725,
-   "convexity_bp": 0.51,
-   "model_rate": 4.72233,
-   "residual_bp": -0.267,
-   "open_interest": 1369694
+   "settle": 95.335,
+   "implied_rate": 4.665,
+   "convexity_bp": 0.5,
+   "model_rate": 4.65865,
+   "residual_bp": -0.635,
+   "open_interest": 1349561
   },
   {
    "contract": "SR1 JAN 28",
    "product": "SR1",
    "ref_start": "2028-01-01",
    "ref_end": "2028-02-01",
-   "settle": 95.28,
-   "implied_rate": 4.72,
+   "settle": 95.335,
+   "implied_rate": 4.665,
    "convexity_bp": 0.48,
-   "model_rate": 4.71854,
-   "residual_bp": -0.146,
+   "model_rate": 4.6639,
+   "residual_bp": -0.11,
    "open_interest": 581
   },
   {
@@ -325,11 +325,11 @@
    "product": "SR1",
    "ref_start": "2028-02-01",
    "ref_end": "2028-03-01",
-   "settle": 95.33,
-   "implied_rate": 4.67,
+   "settle": 95.405,
+   "implied_rate": 4.595,
    "convexity_bp": 0.55,
-   "model_rate": 4.67161,
-   "residual_bp": 0.161,
+   "model_rate": 4.59813,
+   "residual_bp": 0.313,
    "open_interest": 78
   },
   {
@@ -337,238 +337,238 @@
    "product": "SR3",
    "ref_start": "2028-03-15",
    "ref_end": "2028-06-21",
-   "settle": 95.36,
-   "implied_rate": 4.64,
-   "convexity_bp": 0.76,
-   "model_rate": 4.64023,
-   "residual_bp": 0.023,
-   "open_interest": 911869
+   "settle": 95.45,
+   "implied_rate": 4.55,
+   "convexity_bp": 0.75,
+   "model_rate": 4.55082,
+   "residual_bp": 0.082,
+   "open_interest": 933890
   },
   {
    "contract": "SR3 JUN 28",
    "product": "SR3",
    "ref_start": "2028-06-21",
    "ref_end": "2028-09-20",
-   "settle": 95.435,
-   "implied_rate": 4.565,
-   "convexity_bp": 1.06,
-   "model_rate": 4.56515,
-   "residual_bp": 0.015,
-   "open_interest": 732792
+   "settle": 95.54,
+   "implied_rate": 4.46,
+   "convexity_bp": 1.05,
+   "model_rate": 4.4601,
+   "residual_bp": 0.01,
+   "open_interest": 786577
   },
   {
    "contract": "SR3 SEP 28",
    "product": "SR3",
    "ref_start": "2028-09-20",
    "ref_end": "2028-12-20",
-   "settle": 95.485,
-   "implied_rate": 4.515,
-   "convexity_bp": 1.39,
-   "model_rate": 4.51484,
-   "residual_bp": -0.016,
-   "open_interest": 694214
+   "settle": 95.59,
+   "implied_rate": 4.41,
+   "convexity_bp": 1.38,
+   "model_rate": 4.40976,
+   "residual_bp": -0.024,
+   "open_interest": 705132
   },
   {
    "contract": "SR3 DEC 28",
    "product": "SR3",
    "ref_start": "2028-12-20",
    "ref_end": "2029-03-21",
-   "settle": 95.52,
-   "implied_rate": 4.48,
-   "convexity_bp": 1.77,
-   "model_rate": 4.48015,
-   "residual_bp": 0.015,
-   "open_interest": 590231
+   "settle": 95.62,
+   "implied_rate": 4.38,
+   "convexity_bp": 1.76,
+   "model_rate": 4.38026,
+   "residual_bp": 0.026,
+   "open_interest": 614360
   },
   {
    "contract": "SR3 MAR 29",
    "product": "SR3",
    "ref_start": "2029-03-21",
    "ref_end": "2029-06-20",
-   "settle": 95.54,
-   "implied_rate": 4.46,
-   "convexity_bp": 2.18,
-   "model_rate": 4.4599,
-   "residual_bp": -0.01,
-   "open_interest": 385946
+   "settle": 95.635,
+   "implied_rate": 4.365,
+   "convexity_bp": 2.17,
+   "model_rate": 4.36459,
+   "residual_bp": -0.041,
+   "open_interest": 386199
   },
   {
    "contract": "SR3 JUN 29",
    "product": "SR3",
    "ref_start": "2029-06-20",
    "ref_end": "2029-09-19",
-   "settle": 95.55,
-   "implied_rate": 4.45,
-   "convexity_bp": 2.64,
-   "model_rate": 4.45014,
-   "residual_bp": 0.014,
-   "open_interest": 395603
+   "settle": 95.645,
+   "implied_rate": 4.355,
+   "convexity_bp": 2.63,
+   "model_rate": 4.35547,
+   "residual_bp": 0.047,
+   "open_interest": 384985
   },
   {
    "contract": "SR3 SEP 29",
    "product": "SR3",
    "ref_start": "2029-09-19",
    "ref_end": "2029-12-19",
-   "settle": 95.555,
-   "implied_rate": 4.445,
-   "convexity_bp": 3.13,
-   "model_rate": 4.44462,
-   "residual_bp": -0.038,
-   "open_interest": 310726
+   "settle": 95.645,
+   "implied_rate": 4.355,
+   "convexity_bp": 3.12,
+   "model_rate": 4.35446,
+   "residual_bp": -0.054,
+   "open_interest": 311686
   },
   {
    "contract": "SR3 DEC 29",
    "product": "SR3",
    "ref_start": "2029-12-19",
    "ref_end": "2030-03-20",
-   "settle": 95.56,
-   "implied_rate": 4.44,
-   "convexity_bp": 3.67,
-   "model_rate": 4.44052,
-   "residual_bp": 0.052,
-   "open_interest": 279513
+   "settle": 95.645,
+   "implied_rate": 4.355,
+   "convexity_bp": 3.66,
+   "model_rate": 4.35553,
+   "residual_bp": 0.053,
+   "open_interest": 287284
   },
   {
    "contract": "SR3 MAR 30",
    "product": "SR3",
    "ref_start": "2030-03-20",
    "ref_end": "2030-06-19",
-   "settle": 95.555,
-   "implied_rate": 4.445,
-   "convexity_bp": 4.24,
-   "model_rate": 4.44445,
-   "residual_bp": -0.055,
-   "open_interest": 175465
+   "settle": 95.635,
+   "implied_rate": 4.365,
+   "convexity_bp": 4.23,
+   "model_rate": 4.36457,
+   "residual_bp": -0.043,
+   "open_interest": 177183
   },
   {
    "contract": "SR3 JUN 30",
    "product": "SR3",
    "ref_start": "2030-06-19",
    "ref_end": "2030-09-18",
-   "settle": 95.55,
-   "implied_rate": 4.45,
-   "convexity_bp": 4.85,
-   "model_rate": 4.45051,
-   "residual_bp": 0.051,
-   "open_interest": 170886
+   "settle": 95.625,
+   "implied_rate": 4.375,
+   "convexity_bp": 4.84,
+   "model_rate": 4.37535,
+   "residual_bp": 0.035,
+   "open_interest": 170307
   },
   {
    "contract": "SR3 SEP 30",
    "product": "SR3",
    "ref_start": "2030-09-18",
    "ref_end": "2030-12-18",
-   "settle": 95.535,
-   "implied_rate": 4.465,
-   "convexity_bp": 5.49,
-   "model_rate": 4.46463,
-   "residual_bp": -0.037,
-   "open_interest": 181215
+   "settle": 95.61,
+   "implied_rate": 4.39,
+   "convexity_bp": 5.48,
+   "model_rate": 4.38964,
+   "residual_bp": -0.036,
+   "open_interest": 177006
   },
   {
    "contract": "SR3 DEC 30",
    "product": "SR3",
    "ref_start": "2030-12-18",
    "ref_end": "2031-03-19",
-   "settle": 95.52,
-   "implied_rate": 4.48,
-   "convexity_bp": 6.17,
-   "model_rate": 4.48016,
-   "residual_bp": 0.016,
-   "open_interest": 140300
+   "settle": 95.595,
+   "implied_rate": 4.405,
+   "convexity_bp": 6.16,
+   "model_rate": 4.40527,
+   "residual_bp": 0.027,
+   "open_interest": 140174
   },
   {
    "contract": "SR3 MAR 31",
    "product": "SR3",
    "ref_start": "2031-03-19",
    "ref_end": "2031-06-18",
-   "settle": 95.5,
-   "implied_rate": 4.5,
-   "convexity_bp": 6.89,
-   "model_rate": 4.49998,
-   "residual_bp": -0.002,
-   "open_interest": 140223
+   "settle": 95.57,
+   "implied_rate": 4.43,
+   "convexity_bp": 6.87,
+   "model_rate": 4.43,
+   "residual_bp": -0.0,
+   "open_interest": 138212
   },
   {
    "contract": "SR3 JUN 31",
    "product": "SR3",
    "ref_start": "2031-06-18",
    "ref_end": "2031-09-17",
-   "settle": 95.475,
-   "implied_rate": 4.525,
-   "convexity_bp": 7.63,
-   "model_rate": 4.52498,
-   "residual_bp": -0.002,
-   "open_interest": 92704
+   "settle": 95.54,
+   "implied_rate": 4.46,
+   "convexity_bp": 7.62,
+   "model_rate": 4.45981,
+   "residual_bp": -0.019,
+   "open_interest": 92986
   },
   {
    "contract": "SR3 SEP 31",
    "product": "SR3",
    "ref_start": "2031-09-17",
    "ref_end": "2031-12-17",
-   "settle": 95.445,
-   "implied_rate": 4.555,
-   "convexity_bp": 8.41,
-   "model_rate": 4.55507,
-   "residual_bp": 0.007,
-   "open_interest": 59547
+   "settle": 95.51,
+   "implied_rate": 4.49,
+   "convexity_bp": 8.39,
+   "model_rate": 4.4902,
+   "residual_bp": 0.02,
+   "open_interest": 59903
   },
   {
    "contract": "SR3 DEC 31",
    "product": "SR3",
    "ref_start": "2031-12-17",
    "ref_end": "2032-03-17",
-   "settle": 95.41,
-   "implied_rate": 4.59,
-   "convexity_bp": 9.22,
-   "model_rate": 4.59002,
-   "residual_bp": 0.002,
-   "open_interest": 9480
+   "settle": 95.475,
+   "implied_rate": 4.525,
+   "convexity_bp": 9.2,
+   "model_rate": 4.52498,
+   "residual_bp": -0.002,
+   "open_interest": 9684
   },
   {
    "contract": "SR3 MAR 32",
    "product": "SR3",
    "ref_start": "2032-03-17",
    "ref_end": "2032-06-16",
-   "settle": 95.375,
-   "implied_rate": 4.625,
-   "convexity_bp": 10.06,
-   "model_rate": 4.62484,
-   "residual_bp": -0.016,
-   "open_interest": 7589
+   "settle": 95.44,
+   "implied_rate": 4.56,
+   "convexity_bp": 10.04,
+   "model_rate": 4.55985,
+   "residual_bp": -0.015,
+   "open_interest": 7544
   },
   {
    "contract": "SR3 JUN 32",
    "product": "SR3",
    "ref_start": "2032-06-16",
    "ref_end": "2032-09-15",
-   "settle": 95.345,
-   "implied_rate": 4.655,
-   "convexity_bp": 10.93,
-   "model_rate": 4.65512,
+   "settle": 95.41,
+   "implied_rate": 4.59,
+   "convexity_bp": 10.91,
+   "model_rate": 4.59012,
    "residual_bp": 0.012,
-   "open_interest": 2089
+   "open_interest": 2009
   },
   {
    "contract": "SR3 SEP 32",
    "product": "SR3",
    "ref_start": "2032-09-15",
    "ref_end": "2032-12-15",
-   "settle": 95.315,
-   "implied_rate": 4.685,
-   "convexity_bp": 11.83,
-   "model_rate": 4.68496,
+   "settle": 95.38,
+   "implied_rate": 4.62,
+   "convexity_bp": 11.81,
+   "model_rate": 4.61996,
    "residual_bp": -0.004,
-   "open_interest": 1081
+   "open_interest": 929
   },
   {
    "contract": "SR3 DEC 32",
    "product": "SR3",
    "ref_start": "2032-12-15",
    "ref_end": "2033-03-16",
-   "settle": 95.285,
-   "implied_rate": 4.715,
-   "convexity_bp": 12.76,
-   "model_rate": 4.71509,
+   "settle": 95.35,
+   "implied_rate": 4.65,
+   "convexity_bp": 12.74,
+   "model_rate": 4.65009,
    "residual_bp": 0.009,
    "open_interest": 177
   },
@@ -577,10 +577,10 @@
    "product": "SR3",
    "ref_start": "2033-03-16",
    "ref_end": "2033-06-15",
-   "settle": 95.255,
-   "implied_rate": 4.745,
-   "convexity_bp": 13.72,
-   "model_rate": 4.74481,
+   "settle": 95.32,
+   "implied_rate": 4.68,
+   "convexity_bp": 13.7,
+   "model_rate": 4.67981,
    "residual_bp": -0.019,
    "open_interest": 36
   },
@@ -589,11 +589,11 @@
    "product": "SR3",
    "ref_start": "2033-06-15",
    "ref_end": "2033-09-21",
-   "settle": 95.225,
-   "implied_rate": 4.775,
-   "convexity_bp": 14.74,
-   "model_rate": 4.77517,
-   "residual_bp": 0.017,
+   "settle": 95.29,
+   "implied_rate": 4.71,
+   "convexity_bp": 14.72,
+   "model_rate": 4.71016,
+   "residual_bp": 0.016,
    "open_interest": 3
   },
   {
@@ -601,47 +601,47 @@
    "product": "SR3",
    "ref_start": "2033-09-21",
    "ref_end": "2033-12-21",
-   "settle": 95.195,
-   "implied_rate": 4.805,
-   "convexity_bp": 15.79,
-   "model_rate": 4.8053,
+   "settle": 95.26,
+   "implied_rate": 4.74,
+   "convexity_bp": 15.77,
+   "model_rate": 4.7403,
    "residual_bp": 0.03,
-   "open_interest": 0
+   "open_interest": 1
   },
   {
    "contract": "SR3 DEC 33",
    "product": "SR3",
    "ref_start": "2033-12-21",
    "ref_end": "2034-03-15",
-   "settle": 95.17,
-   "implied_rate": 4.83,
-   "convexity_bp": 16.79,
-   "model_rate": 4.82888,
-   "residual_bp": -0.112,
-   "open_interest": 11
+   "settle": 95.235,
+   "implied_rate": 4.765,
+   "convexity_bp": 16.77,
+   "model_rate": 4.76389,
+   "residual_bp": -0.111,
+   "open_interest": 12
   },
   {
    "contract": "SR3 MAR 34",
    "product": "SR3",
    "ref_start": "2034-03-15",
    "ref_end": "2034-06-21",
-   "settle": 95.15,
-   "implied_rate": 4.85,
-   "convexity_bp": 17.85,
-   "model_rate": 4.85189,
-   "residual_bp": 0.189,
-   "open_interest": 0
+   "settle": 95.215,
+   "implied_rate": 4.785,
+   "convexity_bp": 17.83,
+   "model_rate": 4.78687,
+   "residual_bp": 0.187,
+   "open_interest": 1
   },
   {
    "contract": "SR3 JUN 34",
    "product": "SR3",
    "ref_start": "2034-06-21",
    "ref_end": "2034-09-20",
-   "settle": 95.12,
-   "implied_rate": 4.88,
-   "convexity_bp": 18.98,
-   "model_rate": 4.87734,
-   "residual_bp": -0.266,
+   "settle": 95.185,
+   "implied_rate": 4.815,
+   "convexity_bp": 18.96,
+   "model_rate": 4.81235,
+   "residual_bp": -0.265,
    "open_interest": 0
   },
   {
@@ -649,10 +649,10 @@
    "product": "SR3",
    "ref_start": "2034-09-20",
    "ref_end": "2034-12-20",
-   "settle": 95.11,
-   "implied_rate": 4.89,
-   "convexity_bp": 20.09,
-   "model_rate": 4.89331,
+   "settle": 95.175,
+   "implied_rate": 4.825,
+   "convexity_bp": 20.07,
+   "model_rate": 4.82831,
    "residual_bp": 0.331,
    "open_interest": 0
   },
@@ -661,10 +661,10 @@
    "product": "SR3",
    "ref_start": "2034-12-20",
    "ref_end": "2035-03-21",
-   "settle": 95.065,
-   "implied_rate": 4.935,
-   "convexity_bp": 21.22,
-   "model_rate": 4.93187,
+   "settle": 95.13,
+   "implied_rate": 4.87,
+   "convexity_bp": 21.2,
+   "model_rate": 4.86687,
    "residual_bp": -0.313,
    "open_interest": 0
   },
@@ -673,10 +673,10 @@
    "product": "SR3",
    "ref_start": "2035-03-21",
    "ref_end": "2035-06-20",
-   "settle": 95.055,
-   "implied_rate": 4.945,
-   "convexity_bp": 22.38,
-   "model_rate": 4.94718,
+   "settle": 95.12,
+   "implied_rate": 4.88,
+   "convexity_bp": 22.35,
+   "model_rate": 4.88218,
    "residual_bp": 0.218,
    "open_interest": 0
   },
@@ -685,10 +685,10 @@
    "product": "SR3",
    "ref_start": "2035-06-20",
    "ref_end": "2035-09-19",
-   "settle": 95.03,
-   "implied_rate": 4.97,
-   "convexity_bp": 23.56,
-   "model_rate": 4.96842,
+   "settle": 95.095,
+   "implied_rate": 4.905,
+   "convexity_bp": 23.53,
+   "model_rate": 4.90342,
    "residual_bp": -0.158,
    "open_interest": 0
   },
@@ -697,10 +697,10 @@
    "product": "SR3",
    "ref_start": "2035-09-19",
    "ref_end": "2035-12-19",
-   "settle": 95.005,
-   "implied_rate": 4.995,
-   "convexity_bp": 24.75,
-   "model_rate": 4.99687,
+   "settle": 95.07,
+   "implied_rate": 4.93,
+   "convexity_bp": 24.73,
+   "model_rate": 4.93187,
    "residual_bp": 0.187,
    "open_interest": 0
   },
@@ -709,10 +709,10 @@
    "product": "SR3",
    "ref_start": "2035-12-19",
    "ref_end": "2036-03-19",
-   "settle": 94.96,
-   "implied_rate": 5.04,
-   "convexity_bp": 25.97,
-   "model_rate": 5.03833,
+   "settle": 95.025,
+   "implied_rate": 4.975,
+   "convexity_bp": 25.95,
+   "model_rate": 4.97333,
    "residual_bp": -0.167,
    "open_interest": 0
   },
@@ -721,687 +721,677 @@
    "product": "SR3",
    "ref_start": "2036-03-19",
    "ref_end": "2036-06-18",
-   "settle": 94.95,
-   "implied_rate": 5.05,
-   "convexity_bp": 27.21,
-   "model_rate": 5.05058,
+   "settle": 95.015,
+   "implied_rate": 4.985,
+   "convexity_bp": 27.18,
+   "model_rate": 4.98558,
    "residual_bp": 0.058,
    "open_interest": 0
   }
  ],
  "periods": [
   {
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "type": "fomc",
-   "sofr": 3.96483
-  },
-  {
    "start": "2026-12-10",
    "end": "2027-01-28",
    "type": "fomc",
-   "sofr": 4.18376
+   "sofr": 4.17667
   },
   {
    "start": "2027-01-28",
    "end": "2027-03-18",
    "type": "fomc",
-   "sofr": 4.35169
+   "sofr": 4.35993
   },
   {
    "start": "2027-03-18",
    "end": "2027-04-29",
    "type": "fomc",
-   "sofr": 4.51952
+   "sofr": 4.51272
   },
   {
    "start": "2027-04-29",
    "end": "2027-06-10",
    "type": "fomc",
-   "sofr": 4.60317
+   "sofr": 4.59712
   },
   {
    "start": "2027-06-10",
    "end": "2027-07-29",
    "type": "fomc",
-   "sofr": 4.71218
+   "sofr": 4.69995
   },
   {
    "start": "2027-07-29",
    "end": "2027-09-16",
    "type": "fomc",
-   "sofr": 4.7408
+   "sofr": 4.72609
   },
   {
    "start": "2027-09-16",
    "end": "2027-10-28",
    "type": "fomc",
-   "sofr": 4.76881
+   "sofr": 4.7407
   },
   {
    "start": "2027-10-28",
    "end": "2027-12-09",
    "type": "fomc",
-   "sofr": 4.74397
+   "sofr": 4.70556
   },
   {
    "start": "2027-12-09",
    "end": "2028-01-27",
    "type": "fomc",
-   "sofr": 4.72291
+   "sofr": 4.67193
   },
   {
    "start": "2028-01-27",
    "end": "2028-03-01",
    "type": "fomc",
-   "sofr": 4.66608
+   "sofr": 4.59265
   },
   {
    "start": "2028-03-01",
    "end": "2028-04-01",
    "type": "monthly",
-   "sofr": 4.64699
+   "sofr": 4.57307
   },
   {
    "start": "2028-04-01",
    "end": "2028-05-01",
    "type": "monthly",
-   "sofr": 4.61837
+   "sofr": 4.53396
   },
   {
    "start": "2028-05-01",
    "end": "2028-06-01",
    "type": "monthly",
-   "sofr": 4.59076
+   "sofr": 4.4975
   },
   {
    "start": "2028-06-01",
    "end": "2028-07-01",
    "type": "monthly",
-   "sofr": 4.56498
+   "sofr": 4.46544
   },
   {
    "start": "2028-07-01",
    "end": "2028-08-01",
    "type": "monthly",
-   "sofr": 4.54149
+   "sofr": 4.43823
   },
   {
    "start": "2028-08-01",
    "end": "2028-09-01",
    "type": "monthly",
-   "sofr": 4.52043
+   "sofr": 4.4154
   },
   {
    "start": "2028-09-01",
    "end": "2028-10-01",
    "type": "monthly",
-   "sofr": 4.50169
+   "sofr": 4.3963
   },
   {
    "start": "2028-10-01",
    "end": "2028-11-01",
    "type": "monthly",
-   "sofr": 4.48491
+   "sofr": 4.38014
   },
   {
    "start": "2028-11-01",
    "end": "2028-12-01",
    "type": "monthly",
-   "sofr": 4.46971
+   "sofr": 4.36616
   },
   {
    "start": "2028-12-01",
    "end": "2029-01-01",
    "type": "monthly",
-   "sofr": 4.45594
+   "sofr": 4.35401
   },
   {
    "start": "2029-01-01",
    "end": "2029-02-01",
    "type": "monthly",
-   "sofr": 4.44375
+   "sofr": 4.34373
   },
   {
    "start": "2029-02-01",
    "end": "2029-03-01",
    "type": "monthly",
-   "sofr": 4.43334
+   "sofr": 4.33544
   },
   {
    "start": "2029-03-01",
    "end": "2029-04-01",
    "type": "monthly",
-   "sofr": 4.42465
+   "sofr": 4.32881
   },
   {
    "start": "2029-04-01",
    "end": "2029-05-01",
    "type": "monthly",
-   "sofr": 4.41743
+   "sofr": 4.32312
   },
   {
    "start": "2029-05-01",
    "end": "2029-06-01",
    "type": "monthly",
-   "sofr": 4.4113
+   "sofr": 4.31762
   },
   {
    "start": "2029-06-01",
    "end": "2029-07-01",
    "type": "monthly",
-   "sofr": 4.40605
+   "sofr": 4.31222
   },
   {
    "start": "2029-07-01",
    "end": "2029-08-01",
    "type": "monthly",
-   "sofr": 4.40163
+   "sofr": 4.30756
   },
   {
    "start": "2029-08-01",
    "end": "2029-09-01",
    "type": "monthly",
-   "sofr": 4.39799
+   "sofr": 4.30438
   },
   {
    "start": "2029-09-01",
    "end": "2029-10-01",
    "type": "monthly",
-   "sofr": 4.39483
+   "sofr": 4.30264
   },
   {
    "start": "2029-10-01",
    "end": "2029-11-01",
    "type": "monthly",
-   "sofr": 4.39161
+   "sofr": 4.30141
   },
   {
    "start": "2029-11-01",
    "end": "2029-12-01",
    "type": "monthly",
-   "sofr": 4.3879
+   "sofr": 4.29972
   },
   {
    "start": "2029-12-01",
    "end": "2030-01-01",
    "type": "monthly",
-   "sofr": 4.38391
+   "sofr": 4.29752
   },
   {
    "start": "2030-01-01",
    "end": "2030-02-01",
    "type": "monthly",
-   "sofr": 4.38057
+   "sofr": 4.29575
   },
   {
    "start": "2030-02-01",
    "end": "2030-03-01",
    "type": "monthly",
-   "sofr": 4.37872
+   "sofr": 4.29539
   },
   {
    "start": "2030-03-01",
    "end": "2030-04-01",
    "type": "monthly",
-   "sofr": 4.37832
+   "sofr": 4.29654
   },
   {
    "start": "2030-04-01",
    "end": "2030-05-01",
    "type": "monthly",
-   "sofr": 4.37853
+   "sofr": 4.29847
   },
   {
    "start": "2030-05-01",
    "end": "2030-06-01",
    "type": "monthly",
-   "sofr": 4.37832
+   "sofr": 4.30019
   },
   {
    "start": "2030-06-01",
    "end": "2030-07-01",
    "type": "monthly",
-   "sofr": 4.37759
+   "sofr": 4.30141
   },
   {
    "start": "2030-07-01",
    "end": "2030-08-01",
    "type": "monthly",
-   "sofr": 4.37721
+   "sofr": 4.30267
   },
   {
    "start": "2030-08-01",
    "end": "2030-09-01",
    "type": "monthly",
-   "sofr": 4.37823
+   "sofr": 4.30464
   },
   {
    "start": "2030-09-01",
    "end": "2030-10-01",
    "type": "monthly",
-   "sofr": 4.38081
+   "sofr": 4.30741
   },
   {
    "start": "2030-10-01",
    "end": "2030-11-01",
    "type": "monthly",
-   "sofr": 4.38417
+   "sofr": 4.31042
   },
   {
    "start": "2030-11-01",
    "end": "2030-12-01",
    "type": "monthly",
-   "sofr": 4.38738
+   "sofr": 4.3131
   },
   {
    "start": "2030-12-01",
    "end": "2031-01-01",
    "type": "monthly",
-   "sofr": 4.39014
+   "sofr": 4.31548
   },
   {
    "start": "2031-01-01",
    "end": "2031-02-01",
    "type": "monthly",
-   "sofr": 4.39278
+   "sofr": 4.31822
   },
   {
    "start": "2031-02-01",
    "end": "2031-03-01",
    "type": "monthly",
-   "sofr": 4.39584
+   "sofr": 4.32207
   },
   {
    "start": "2031-03-01",
    "end": "2031-04-01",
    "type": "monthly",
-   "sofr": 4.39958
+   "sofr": 4.32729
   },
   {
    "start": "2031-04-01",
    "end": "2031-05-01",
    "type": "monthly",
-   "sofr": 4.40402
+   "sofr": 4.33372
   },
   {
    "start": "2031-05-01",
    "end": "2031-06-01",
    "type": "monthly",
-   "sofr": 4.40906
+   "sofr": 4.34094
   },
   {
    "start": "2031-06-01",
    "end": "2031-07-01",
    "type": "monthly",
-   "sofr": 4.41462
+   "sofr": 4.34856
   },
   {
    "start": "2031-07-01",
    "end": "2031-08-01",
    "type": "monthly",
-   "sofr": 4.42068
+   "sofr": 4.35618
   },
   {
    "start": "2031-08-01",
    "end": "2031-09-01",
    "type": "monthly",
-   "sofr": 4.42724
+   "sofr": 4.36353
   },
   {
    "start": "2031-09-01",
    "end": "2031-10-01",
    "type": "monthly",
-   "sofr": 4.43432
+   "sofr": 4.3707
   },
   {
    "start": "2031-10-01",
    "end": "2031-11-01",
    "type": "monthly",
-   "sofr": 4.44201
+   "sofr": 4.37811
   },
   {
    "start": "2031-11-01",
    "end": "2031-12-01",
    "type": "monthly",
-   "sofr": 4.45034
+   "sofr": 4.38618
   },
   {
    "start": "2031-12-01",
    "end": "2032-01-01",
    "type": "monthly",
-   "sofr": 4.45923
+   "sofr": 4.395
   },
   {
    "start": "2032-01-01",
    "end": "2032-02-01",
    "type": "monthly",
-   "sofr": 4.46849
+   "sofr": 4.40431
   },
   {
    "start": "2032-02-01",
    "end": "2032-03-01",
    "type": "monthly",
-   "sofr": 4.47784
+   "sofr": 4.41373
   },
   {
    "start": "2032-03-01",
    "end": "2032-04-01",
    "type": "monthly",
-   "sofr": 4.48697
+   "sofr": 4.42289
   },
   {
    "start": "2032-04-01",
    "end": "2032-05-01",
    "type": "monthly",
-   "sofr": 4.49555
+   "sofr": 4.43147
   },
   {
    "start": "2032-05-01",
    "end": "2032-06-01",
    "type": "monthly",
-   "sofr": 4.50337
+   "sofr": 4.43927
   },
   {
    "start": "2032-06-01",
    "end": "2032-07-01",
    "type": "monthly",
-   "sofr": 4.51049
+   "sofr": 4.44639
   },
   {
    "start": "2032-07-01",
    "end": "2032-08-01",
    "type": "monthly",
-   "sofr": 4.51724
+   "sofr": 4.45314
   },
   {
    "start": "2032-08-01",
    "end": "2032-09-01",
    "type": "monthly",
-   "sofr": 4.52397
+   "sofr": 4.45988
   },
   {
    "start": "2032-09-01",
    "end": "2032-10-01",
    "type": "monthly",
-   "sofr": 4.53084
+   "sofr": 4.46676
   },
   {
    "start": "2032-10-01",
    "end": "2032-11-01",
    "type": "monthly",
-   "sofr": 4.53781
+   "sofr": 4.47373
   },
   {
    "start": "2032-11-01",
    "end": "2032-12-01",
    "type": "monthly",
-   "sofr": 4.54477
+   "sofr": 4.48069
   },
   {
    "start": "2032-12-01",
    "end": "2033-01-01",
    "type": "monthly",
-   "sofr": 4.5517
+   "sofr": 4.48763
   },
   {
    "start": "2033-01-01",
    "end": "2033-02-01",
    "type": "monthly",
-   "sofr": 4.55867
+   "sofr": 4.49459
   },
   {
    "start": "2033-02-01",
    "end": "2033-03-01",
    "type": "monthly",
-   "sofr": 4.56566
+   "sofr": 4.50159
   },
   {
    "start": "2033-03-01",
    "end": "2033-04-01",
    "type": "monthly",
-   "sofr": 4.57254
+   "sofr": 4.50846
   },
   {
    "start": "2033-04-01",
    "end": "2033-05-01",
    "type": "monthly",
-   "sofr": 4.57901
+   "sofr": 4.51494
   },
   {
    "start": "2033-05-01",
    "end": "2033-06-01",
    "type": "monthly",
-   "sofr": 4.5849
+   "sofr": 4.52085
   },
   {
    "start": "2033-06-01",
    "end": "2033-07-01",
    "type": "monthly",
-   "sofr": 4.59035
+   "sofr": 4.52632
   },
   {
    "start": "2033-07-01",
    "end": "2033-08-01",
    "type": "monthly",
-   "sofr": 4.59583
+   "sofr": 4.53183
   },
   {
    "start": "2033-08-01",
    "end": "2033-09-01",
    "type": "monthly",
-   "sofr": 4.60184
+   "sofr": 4.53785
   },
   {
    "start": "2033-09-01",
    "end": "2033-10-01",
    "type": "monthly",
-   "sofr": 4.6086
+   "sofr": 4.5446
   },
   {
    "start": "2033-10-01",
    "end": "2033-11-01",
    "type": "monthly",
-   "sofr": 4.61605
+   "sofr": 4.55202
   },
   {
    "start": "2033-11-01",
    "end": "2033-12-01",
    "type": "monthly",
-   "sofr": 4.62378
+   "sofr": 4.55972
   },
   {
    "start": "2033-12-01",
    "end": "2034-01-01",
    "type": "monthly",
-   "sofr": 4.6309
+   "sofr": 4.56681
   },
   {
    "start": "2034-01-01",
    "end": "2034-02-01",
    "type": "monthly",
-   "sofr": 4.63602
+   "sofr": 4.57191
   },
   {
    "start": "2034-02-01",
    "end": "2034-03-01",
    "type": "monthly",
-   "sofr": 4.63827
+   "sofr": 4.57419
   },
   {
    "start": "2034-03-01",
    "end": "2034-04-01",
    "type": "monthly",
-   "sofr": 4.63878
+   "sofr": 4.57475
   },
   {
    "start": "2034-04-01",
    "end": "2034-05-01",
    "type": "monthly",
-   "sofr": 4.64056
+   "sofr": 4.57658
   },
   {
    "start": "2034-05-01",
    "end": "2034-06-01",
    "type": "monthly",
-   "sofr": 4.64571
+   "sofr": 4.58175
   },
   {
    "start": "2034-06-01",
    "end": "2034-07-01",
    "type": "monthly",
-   "sofr": 4.65362
+   "sofr": 4.58964
   },
   {
    "start": "2034-07-01",
    "end": "2034-08-01",
    "type": "monthly",
-   "sofr": 4.66063
+   "sofr": 4.59663
   },
   {
    "start": "2034-08-01",
    "end": "2034-09-01",
    "type": "monthly",
-   "sofr": 4.66295
+   "sofr": 4.59892
   },
   {
    "start": "2034-09-01",
    "end": "2034-10-01",
    "type": "monthly",
-   "sofr": 4.66102
+   "sofr": 4.59699
   },
   {
    "start": "2034-10-01",
    "end": "2034-11-01",
    "type": "monthly",
-   "sofr": 4.6599
+   "sofr": 4.59587
   },
   {
    "start": "2034-11-01",
    "end": "2034-12-01",
    "type": "monthly",
-   "sofr": 4.66521
+   "sofr": 4.60119
   },
   {
    "start": "2034-12-01",
    "end": "2035-01-01",
    "type": "monthly",
-   "sofr": 4.67708
+   "sofr": 4.61307
   },
   {
    "start": "2035-01-01",
    "end": "2035-02-01",
    "type": "monthly",
-   "sofr": 4.6901
+   "sofr": 4.62609
   },
   {
    "start": "2035-02-01",
    "end": "2035-03-01",
    "type": "monthly",
-   "sofr": 4.69764
+   "sofr": 4.63363
   },
   {
    "start": "2035-03-01",
    "end": "2035-04-01",
    "type": "monthly",
-   "sofr": 4.69827
+   "sofr": 4.63427
   },
   {
    "start": "2035-04-01",
    "end": "2035-05-01",
    "type": "monthly",
-   "sofr": 4.69544
+   "sofr": 4.63144
   },
   {
    "start": "2035-05-01",
    "end": "2035-06-01",
    "type": "monthly",
-   "sofr": 4.69462
+   "sofr": 4.63062
   },
   {
    "start": "2035-06-01",
    "end": "2035-07-01",
    "type": "monthly",
-   "sofr": 4.69777
+   "sofr": 4.63378
   },
   {
    "start": "2035-07-01",
    "end": "2035-08-01",
    "type": "monthly",
-   "sofr": 4.70311
+   "sofr": 4.63911
   },
   {
    "start": "2035-08-01",
    "end": "2035-09-01",
    "type": "monthly",
-   "sofr": 4.7076
+   "sofr": 4.64361
   },
   {
    "start": "2035-09-01",
    "end": "2035-10-01",
    "type": "monthly",
-   "sofr": 4.71087
+   "sofr": 4.64688
   },
   {
    "start": "2035-10-01",
    "end": "2035-11-01",
    "type": "monthly",
-   "sofr": 4.71552
+   "sofr": 4.65153
   },
   {
    "start": "2035-11-01",
    "end": "2035-12-01",
    "type": "monthly",
-   "sofr": 4.72425
+   "sofr": 4.66026
   },
   {
    "start": "2035-12-01",
    "end": "2036-01-01",
    "type": "monthly",
-   "sofr": 4.7365
+   "sofr": 4.67251
   },
   {
    "start": "2036-01-01",
    "end": "2036-02-01",
    "type": "monthly",
-   "sofr": 4.74841
+   "sofr": 4.68443
   },
   {
    "start": "2036-02-01",
    "end": "2036-03-01",
    "type": "monthly",
-   "sofr": 4.75575
+   "sofr": 4.69177
   },
   {
    "start": "2036-03-01",
    "end": "2036-04-01",
    "type": "monthly",
-   "sofr": 4.75707
+   "sofr": 4.69309
   },
   {
    "start": "2036-04-01",
    "end": "2036-05-01",
    "type": "monthly",
-   "sofr": 4.75382
+   "sofr": 4.68984
   },
   {
    "start": "2036-05-01",
    "end": "2036-06-01",
    "type": "monthly",
-   "sofr": 4.7485
+   "sofr": 4.68453
   },
   {
    "start": "2036-06-01",
    "end": "2036-06-18",
    "type": "monthly",
-   "sofr": 4.74267
+   "sofr": 4.6787
   }
  ],
  "sofr_fixings": [
-  [
-   "2026-07-13",
-   3.6
-  ],
   [
    "2026-07-14",
    3.63
@@ -1808,6 +1798,10 @@
   ],
   [
    "2026-12-08",
+   3.91
+  ],
+  [
+   "2026-12-09",
    3.91
   ]
  ]
